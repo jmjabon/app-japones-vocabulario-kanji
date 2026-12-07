@@ -1,12 +1,25 @@
 {
-  "current_version": 1.1,
+  "app_name": "Kondo Japonés",
   "levels": [
     {
       "id": "n5",
-      "name": "JLPT N5",
+      "label": "N5",
+      "subtitle": "JLPT Inicial",
       "vocab_file": "n5_vocab.json",
       "kanji_file": "n5_kanji.json",
-      "checkpoint_interval": 5
+      "vocab_badge": "800 Palabras",
+      "kanji_badge": "102 Kanjis",
+      "accent": "indigo"
+    },
+    {
+      "id": "n4",
+      "label": "N4",
+      "subtitle": "JLPT Básico",
+      "vocab_file": "n4_vocab.json",
+      "kanji_file": "n4_kanji.json",
+      "vocab_badge": "Vocabulario N4",
+      "kanji_badge": "Kanjis N4",
+      "accent": "emerald"
     }
   ]
 }

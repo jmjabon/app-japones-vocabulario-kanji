@@ -1,25 +1,67 @@
-import { loadProgress, exportProgress, importProgress, markThemeCompleted } from './storage.js';
+import { loadProgress, saveProgress, exportProgress, importProgress, markThemeCompleted } from './storage.js';
+import { getManifest, getVocabData, getKanjiData, getKanaData } from './dataService.js';
 import { shuffleArray, getDistractors } from './utils.js';
 import { playJapaneseAudio } from './audio.js';
 import { getDueItems, processReview } from './srs.js';
-import { getManifest, getVocabData, getKanjiData, getKanaData } from './dataService.js';
 
 let appState = null;
 let manifestData = null;
+let levelThemeIndex = {}; // Guarda los theme_id de cada nivel para calcular el % real
 
 const initUI = () => {
     lucide.createIcons();
 };
 
-const buildMasterDictionary = async () => {
-    let vocabData = await getVocabData(manifestData.levels[0].vocab_file);
-    let kanjiData = await getKanjiData(manifestData.levels[0].kanji_file);
-    if (!Array.isArray(vocabData)) vocabData = [vocabData];
-    if (!Array.isArray(kanjiData)) kanjiData = [kanjiData];
+const getActiveLevel = () => {
+    const activeId = appState?.current_level || 'n5';
+    return manifestData.levels.find(l => l.id === activeId) || manifestData.levels[0];
+};
 
+// Indexa los temas de cada nivel al arrancar para que renderDashboard sea instantáneo
+const preloadLevelStats = async () => {
+    levelThemeIndex = {};
+    for (const level of manifestData.levels) {
+        const vocabIds = [];
+        const kanjiIds = [];
+        try {
+            let vData = await getVocabData(level.vocab_file);
+            if (Array.isArray(vData)) {
+                vData.forEach(b => b.themes?.forEach(t => { if (t.theme_id) vocabIds.push(t.theme_id); }));
+            }
+        } catch (e) { /* Nivel sin vocab aún */ }
+
+        try {
+            let kData = await getKanjiData(level.kanji_file);
+            if (Array.isArray(kData)) {
+                kData.forEach(b => b.themes?.forEach(t => { if (t.theme_id) kanjiIds.push(t.theme_id); }));
+            }
+        } catch (e) { /* Nivel sin kanjis aún */ }
+
+        levelThemeIndex[level.id] = { vocabIds, kanjiIds };
+    }
+};
+
+// Diccionario maestro GLOBAL (combina N5, N4 y futuros niveles para el SRS)
+const buildMasterDictionary = async () => {
     const dict = {};
-    vocabData.forEach(block => block.themes?.forEach(theme => theme.items?.forEach(item => dict[item.id] = { ...item, type: 'vocab', allItems: theme.items })));
-    kanjiData.forEach(block => block.themes?.forEach(theme => theme.items?.forEach(item => dict[item.id] = { ...item, type: 'kanji', allItems: theme.items })));
+    for (const level of manifestData.levels) {
+        const levelLabel = level.label || level.id.toUpperCase();
+        try {
+            let vocabData = await getVocabData(level.vocab_file);
+            if (vocabData && !Array.isArray(vocabData)) vocabData = [vocabData];
+            vocabData?.forEach(block => block.themes?.forEach(theme => theme.items?.forEach(item => {
+                dict[item.id] = { ...item, type: 'vocab', levelId: level.id, levelLabel, allItems: theme.items };
+            })));
+        } catch (e) { /* Ignora si el archivo aún está vacío */ }
+
+        try {
+            let kanjiData = await getKanjiData(level.kanji_file);
+            if (kanjiData && !Array.isArray(kanjiData)) kanjiData = [kanjiData];
+            kanjiData?.forEach(block => block.themes?.forEach(theme => theme.items?.forEach(item => {
+                dict[item.id] = { ...item, type: 'kanji', levelId: level.id, levelLabel, allItems: theme.items };
+            })));
+        } catch (e) { /* Ignora si el archivo aún está vacío */ }
+    }
     return dict;
 };
 
@@ -39,28 +81,61 @@ const formatVocabDisplay = (item, isLarge = false) => {
 
 // --- HOME HUB / PANTALLA DE INICIO ---
 
+const bootApp = async () => {
+    try {
+        initUI();
+        appState = loadProgress();
+        manifestData = await getManifest();
+        if (!manifestData) throw new Error("No se pudo cargar el manifest.json");
+        await preloadLevelStats();
+        renderDashboard();
+    } catch (error) {
+        document.getElementById('app-view').innerHTML = `<div class="p-6 bg-red-50 text-red-800 border-2 border-red-200 rounded-3xl max-w-md mx-auto mt-10 apple-shadow"><p class="font-bold text-xl mb-2"><i data-lucide="alert-triangle" class="inline w-6 h-6 mb-1"></i> Error fatal</p><p class="text-sm font-medium">${error.message}</p></div>`;
+        lucide.createIcons();
+    }
+};
+
 const renderDashboard = () => {
-    appState = loadProgress(); 
+    appState = loadProgress();
+    const activeLevel = getActiveLevel();
+    const isN4 = activeLevel.id === 'n4';
+
     const dueItems = getDueItems();
     const dueCount = dueItems.length;
 
-    const completedVocab = appState.progress.completed_vocab_themes.length;
-    const completedKanji = appState.progress.completed_kanji_themes.length;
-    const totalMastery = Math.min(100, Math.round(((completedVocab + completedKanji) / 6) * 100));
+    // Cálculo real de progreso filtrado al nivel seleccionado
+    const stats = levelThemeIndex[activeLevel.id] || { vocabIds: [], kanjiIds: [] };
+    const totalThemes = stats.vocabIds.length + stats.kanjiIds.length;
+    const completedVocab = stats.vocabIds.filter(id => appState.progress.completed_vocab_themes.includes(id)).length;
+    const completedKanji = stats.kanjiIds.filter(id => appState.progress.completed_kanji_themes.includes(id)).length;
+    const totalMastery = totalThemes > 0 ? Math.min(100, Math.round(((completedVocab + completedKanji) / totalThemes) * 100)) : 0;
+
+    const badgeBg = isN4 ? 'bg-emerald-600 shadow-emerald-600/30' : 'bg-indigo-600 shadow-indigo-600/30';
+    const levelButtonsHtml = manifestData.levels.map(lvl => {
+        const isActive = lvl.id === activeLevel.id;
+        const activeStyle = lvl.id === 'n4'
+            ? 'bg-white text-emerald-700 shadow-sm'
+            : 'bg-white text-indigo-700 shadow-sm';
+        return `
+            <button class="level-switch-btn flex-1 py-2 text-sm font-extrabold rounded-xl transition-all ${isActive ? activeStyle : 'text-gray-500 hover:text-gray-800'}" data-level="${lvl.id}">
+                ${lvl.label} · ${lvl.subtitle.replace('JLPT ', '')}
+            </button>
+        `;
+    }).join('');
 
     document.getElementById('app-view').innerHTML = `
         <div class="w-full pt-4 pb-[calc(3rem+env(safe-area-inset-bottom))] animate-fade-in space-y-6">
             <header class="flex justify-between items-center px-1">
                 <div class="flex items-center gap-3.5">
-                    <div class="w-11 h-11 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-black text-sm tracking-wider shadow-sm shadow-indigo-600/30">
-                        N5
+                    <div class="w-11 h-11 rounded-2xl ${badgeBg} text-white flex items-center justify-center font-black text-sm tracking-wider shadow-sm transition-colors">
+                        ${activeLevel.label}
                     </div>
                     <div>
                         <div class="flex items-center gap-2">
                             <h1 class="text-xl font-bold text-gray-900 tracking-tight">Kondo Japonés</h1>
                             <span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
                         </div>
-                        <p class="text-xs text-gray-400 font-medium">JLPT Inicial · ${totalMastery}% dominado</p>
+                        <p class="text-xs text-gray-400 font-medium">${activeLevel.subtitle} · ${totalMastery}% dominado</p>
                     </div>
                 </div>
                 
@@ -69,15 +144,21 @@ const renderDashboard = () => {
                 </button>
             </header>
 
+            <!-- SELECTOR DE NIVEL (Opción A: Segmented Control iOS) -->
+            <div class="bg-gray-200/70 p-1.5 rounded-2xl flex gap-1.5 w-full">
+                ${levelButtonsHtml}
+            </div>
+
+            <!-- SRS GLOBAL -->
             <section class="relative overflow-hidden bg-gradient-to-br from-indigo-600 via-indigo-700 to-indigo-900 text-white p-7 rounded-[2rem] shadow-xl shadow-indigo-500/10 border border-indigo-400/20">
                 <div class="absolute -right-6 -bottom-8 opacity-10 select-none text-9xl font-black font-serif pointer-events-none">復</div>
                 <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
                     <div class="space-y-1.5">
                         <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-white/15 text-indigo-100 backdrop-blur-md uppercase tracking-wider">
-                            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Repaso Espaciado (SRS)
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Repaso Espaciado Global (SRS)
                         </span>
                         <h2 class="text-2xl font-bold tracking-tight text-white">Memoria a Largo Plazo</h2>
-                        <p class="text-sm text-indigo-200 max-w-sm">Refuerza las tarjetas que tu cerebro está a punto de olvidar.</p>
+                        <p class="text-sm text-indigo-200 max-w-sm">Refuerza todas tus tarjetas activas (N5 + N4) antes de olvidarlas.</p>
                     </div>
 
                     <div class="flex items-center gap-3 w-full md:w-auto">
@@ -94,12 +175,12 @@ const renderDashboard = () => {
 
             <section class="space-y-3">
                 <div class="flex justify-between items-baseline px-1">
-                    <h3 class="text-lg font-bold text-gray-900">Rutas de Estudio</h3>
+                    <h3 class="text-lg font-bold text-gray-900">Rutas de Estudio · ${activeLevel.label}</h3>
                     <span class="text-xs font-semibold text-gray-400 uppercase tracking-widest">Temario Oficial</span>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <!-- NUEVA TARJETA KANA (Ancho completo arriba) -->
+                    <!-- TARJETA KANA (Transversal) -->
                     <div id="btn-start-kana" class="group md:col-span-2 relative overflow-hidden bg-white p-6 rounded-[2rem] border border-gray-200/80 shadow-sm hover:shadow-md hover:border-cyan-300 active:scale-[0.99] transition-all cursor-pointer">
                         <div class="absolute right-4 -bottom-3 text-8xl font-black text-cyan-500/[0.05] select-none font-serif group-hover:scale-105 transition-transform">あ</div>
                         <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
@@ -123,10 +204,10 @@ const renderDashboard = () => {
                         <div class="relative z-10 flex flex-col h-full justify-between gap-6">
                             <div class="flex items-start justify-between">
                                 <div class="w-14 h-14 rounded-2xl bg-rose-50 border border-rose-100 flex items-center justify-center text-rose-600 font-serif font-black text-2xl shadow-sm">語</div>
-                                <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-gray-100 text-gray-600 group-hover:bg-rose-50 group-hover:text-rose-600 transition-colors">800 Palabras</span>
+                                <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-gray-100 text-gray-600 group-hover:bg-rose-50 group-hover:text-rose-600 transition-colors">${activeLevel.vocab_badge || activeLevel.label}</span>
                             </div>
                             <div>
-                                <h4 class="text-xl font-bold text-gray-900 group-hover:text-rose-600 transition-colors">Vocabulario</h4>
+                                <h4 class="text-xl font-bold text-gray-900 group-hover:text-rose-600 transition-colors">Vocabulario ${activeLevel.label}</h4>
                                 <p class="text-sm text-gray-500 mt-1">Sonido primero en Kana, con apoyo de kanji secundario y audio nativo.</p>
                             </div>
                         </div>
@@ -138,10 +219,10 @@ const renderDashboard = () => {
                         <div class="relative z-10 flex flex-col h-full justify-between gap-6">
                             <div class="flex items-start justify-between">
                                 <div class="w-14 h-14 rounded-2xl bg-slate-900 text-amber-300 border border-slate-800 flex items-center justify-center font-serif font-black text-2xl shadow-sm">漢</div>
-                                <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-gray-100 text-gray-600 group-hover:bg-slate-100 group-hover:text-slate-900 transition-colors">100 Kanjis</span>
+                                <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-gray-100 text-gray-600 group-hover:bg-slate-100 group-hover:text-slate-900 transition-colors">${activeLevel.kanji_badge || activeLevel.label}</span>
                             </div>
                             <div>
-                                <h4 class="text-xl font-bold text-gray-900 group-hover:text-slate-900 transition-colors">Kanjis</h4>
+                                <h4 class="text-xl font-bold text-gray-900 group-hover:text-slate-900 transition-colors">Kanjis ${activeLevel.label}</h4>
                                 <p class="text-sm text-gray-500 mt-1">Aprende con Flashcards previas, despiece de radicales y palabras compuestas.</p>
                             </div>
                         </div>
@@ -152,15 +233,30 @@ const renderDashboard = () => {
     `;
     lucide.createIcons();
 
+    // Eventos del selector de nivel
+    document.querySelectorAll('.level-switch-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const newLevel = e.currentTarget.getAttribute('data-level');
+            if (newLevel !== appState.current_level) {
+                appState.current_level = newLevel;
+                saveProgress(appState);
+                renderDashboard();
+            }
+        });
+    });
+
     if (dueCount > 0) document.getElementById('btn-start-srs').addEventListener('click', () => startSRSSession(dueItems));
     document.getElementById('btn-srs-stats').addEventListener('click', renderSRSStats);
-    document.getElementById('btn-start-vocab').addEventListener('click', async () => renderBlockList(await getVocabData(manifestData.levels[0].vocab_file), 'vocab'));
-    document.getElementById('btn-start-kanji').addEventListener('click', async () => renderBlockList(await getKanjiData(manifestData.levels[0].kanji_file), 'kanji'));
+    document.getElementById('btn-start-kana').addEventListener('click', async () => renderKanaSubmenu(await getKanaData()));
+    document.getElementById('btn-start-vocab').addEventListener('click', async () => {
+        const data = await getVocabData(activeLevel.vocab_file);
+        renderBlockList(Array.isArray(data) ? data : [], 'vocab');
+    });
+    document.getElementById('btn-start-kanji').addEventListener('click', async () => {
+        const data = await getKanjiData(activeLevel.kanji_file);
+        renderBlockList(Array.isArray(data) ? data : [], 'kanji');
+    });
     document.getElementById('btn-export-quick')?.addEventListener('click', renderSettingsModal);
-    document.getElementById('btn-start-kana').addEventListener('click', async () => {
-    const kanaData = await getKanaData();
-    renderKanaSubmenu(kanaData); // ¡Esta es la función que construiremos en la Fase 2!
-});
 };
 
 // --- ESTADÍSTICAS DE MEMORIA SRS ---
@@ -314,22 +410,33 @@ const renderBlockList = (blocksData, type) => {
         `;
     }).join('');
 
+const activeLevel = getActiveLevel();
+    const emptyStateHtml = `
+        <div class="bg-white border-2 border-dashed border-gray-200 rounded-[2rem] p-10 text-center space-y-3">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 mx-auto flex items-center justify-center">
+                <i data-lucide="package-open" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900">Nivel ${activeLevel.label} preparado</h3>
+            <p class="text-sm text-gray-500 max-w-sm mx-auto">La estructura está lista. Cuando cargues los bloques en <code>data/${isVocab ? activeLevel.vocab_file : activeLevel.kanji_file}</code> aparecerán aquí automáticamente.</p>
+        </div>
+    `;
+
     document.getElementById('app-view').innerHTML = `
         <div class="w-full pt-4 pb-[calc(3rem+env(safe-area-inset-bottom))] animate-fade-in space-y-6">
             <header class="flex items-center justify-between px-1">
                 <button id="btn-back" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-gray-900 transition-colors py-2">
                     <i data-lucide="arrow-left" class="w-4 h-4"></i> Inicio
                 </button>
-                <span class="text-xs font-bold px-3 py-1 bg-gray-100 rounded-full text-gray-600 uppercase tracking-widest">${type}</span>
+                <span class="text-xs font-bold px-3 py-1 bg-gray-100 rounded-full text-gray-600 uppercase tracking-widest">${activeLevel.label} · ${type}</span>
             </header>
 
             <div class="px-1">
-                <h2 class="text-2xl font-bold text-gray-900 tracking-tight">${isVocab ? 'Unidades de Vocabulario' : 'Unidades de Kanji'}</h2>
+                <h2 class="text-2xl font-bold text-gray-900 tracking-tight">${isVocab ? `Vocabulario ${activeLevel.label}` : `Kanjis ${activeLevel.label}`}</h2>
                 <p class="text-sm text-gray-500 mt-1">Completa cada tema con un 100% de aciertos para avanzar.</p>
             </div>
 
             <div class="space-y-3">
-                ${html}
+                ${validBlocks.length > 0 ? html : emptyStateHtml}
             </div>
         </div>
     `;
@@ -367,7 +474,10 @@ const startSRSSession = async (dueItemsIds) => {
         document.getElementById('app-view').innerHTML = `
             <div class="flex flex-col h-full w-full pt-4 pb-[calc(2rem+env(safe-area-inset-bottom))] animate-fade-in">
                 <div class="flex justify-between items-center text-gray-500 font-bold mb-8 px-2">
-                    <span class="bg-indigo-100 text-indigo-800 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide">Repaso Oficial</span>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-indigo-100 text-indigo-800 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide">Repaso Global</span>
+                        <span class="${item.levelId === 'n4' ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-700'} px-2.5 py-1.5 rounded-full text-xs font-extrabold">${item.levelLabel || 'N5'}</span>
+                    </div>
                     <span class="text-sm bg-gray-100 px-3 py-1 rounded-full">${currentIndex + 1} / ${sessionQueue.length}</span>
                     <button id="btn-quit" class="active:opacity-50 p-2 transition-opacity"><i data-lucide="x" class="w-6 h-6"></i></button>
                 </div>

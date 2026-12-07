@@ -1,5 +1,6 @@
 export const loadProgress = () => {
     const defaultState = {
+        current_level: 'n5',
         progress: {
             completed_vocab_themes: [],
             unlocked_vocab_themes: [],
@@ -11,11 +12,13 @@ export const loadProgress = () => {
     const saved = localStorage.getItem('kanjimaster_state');
     if (saved) {
         const parsed = JSON.parse(saved);
-        // Seguro antiquiebres: Asegura que los arrays existan siempre
+        if (!parsed.current_level) parsed.current_level = 'n5';
+        if (!parsed.progress) parsed.progress = { ...defaultState.progress };
         if (!parsed.progress.unlocked_vocab_themes) parsed.progress.unlocked_vocab_themes = [];
         if (!parsed.progress.unlocked_kanji_themes) parsed.progress.unlocked_kanji_themes = [];
         if (!parsed.progress.completed_vocab_themes) parsed.progress.completed_vocab_themes = [];
         if (!parsed.progress.completed_kanji_themes) parsed.progress.completed_kanji_themes = [];
+        if (!parsed.leitner) parsed.leitner = {};
         return parsed;
     }
     return defaultState;
