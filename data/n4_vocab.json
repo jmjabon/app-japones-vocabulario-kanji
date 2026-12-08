@@ -1,1 +1,1816 @@
-[]
+[
+    {
+  "block_id": "v4_block_01",
+  "block_title": "Bloque 1: Planes, Rutina y Tiempo",
+  "themes": [
+    {
+      "theme_id": "v4_t01",
+      "theme_title": "Planes y Preparación",
+      "items": [
+        { "id": "v4_001", "kanji": "計画", "kana": "けいかく", "meaning": "Plan / Proyecto" },
+        { "id": "v4_002", "kanji": "予定", "kana": "よてい", "meaning": "Programa / Horario previsto" },
+        { "id": "v4_003", "kanji": "準備", "kana": "じゅんび", "meaning": "Preparación" },
+        { "id": "v4_004", "kanji": "予約", "kana": "よやく", "meaning": "Reserva" },
+        { "id": "v4_005", "kanji": "約束", "kana": "やくそく", "meaning": "Promesa / Cita" },
+        { "id": "v4_006", "kanji": "用事", "kana": "ようじ", "meaning": "Asunto / Recado" },
+        { "id": "v4_007", "kanji": "支度", "kana": "したく", "meaning": "Preparativos" }
+      ]
+    },
+    {
+      "theme_id": "v4_t02",
+      "theme_title": "Fechas y Periodos",
+      "items": [
+        { "id": "v4_008", "kanji": "最近", "kana": "さいきん", "meaning": "Recientemente / Últimamente" },
+        { "id": "v4_009", "kanji": "将来", "kana": "しょうらい", "meaning": "Futuro" },
+        { "id": "v4_010", "kanji": "昔", "kana": "むかし", "meaning": "Antaño / Hace mucho tiempo" },
+        { "id": "v4_011", "kanji": "季節", "kana": "きせつ", "meaning": "Estación del año" },
+        { "id": "v4_012", "kanji": "期間", "kana": "きかん", "meaning": "Periodo / Plazo" },
+        { "id": "v4_013", "kanji": "途中", "kana": "とちゅう", "meaning": "A mitad de camino / Durante" },
+        { "id": "v4_014", "kanji": "間", "kana": "あいだ", "meaning": "Intervalo / Entre" }
+      ]
+    },
+    {
+      "theme_id": "v4_t03",
+      "theme_title": "Momentos y Frecuencia",
+      "items": [
+        { "id": "v4_015", "kanji": "昼間", "kana": "ひるま", "meaning": "Durante el día" },
+        { "id": "v4_016", "kanji": "今夜", "kana": "こんや", "meaning": "Esta noche" },
+        { "id": "v4_017", "kana": "さっき", "meaning": "Hace un momento" },
+        { "id": "v4_018", "kana": "しばらく", "meaning": "Un rato / Por un tiempo" },
+        { "id": "v4_019", "kana": "ずっと", "meaning": "Todo el tiempo / Mucho más" },
+        { "id": "v4_020", "kana": "たまに", "meaning": "De vez en cuando" },
+        { "id": "v4_021", "kana": "めったに", "meaning": "Rara vez (con negativo)" }
+      ]
+    },
+    {
+      "theme_id": "v4_t04",
+      "theme_title": "Ritmo y Puntualidad",
+      "items": [
+        { "id": "v4_022", "kanji": "急ぐ", "kana": "いそぐ", "meaning": "Darse prisa" },
+        { "id": "v4_023", "kanji": "遅れる", "kana": "おくれる", "meaning": "Llegar tarde / Retrasarse" },
+        { "id": "v4_024", "kanji": "間に合う", "kana": "まにあう", "meaning": "Llegar a tiempo" },
+        { "id": "v4_025", "kanji": "続く", "kana": "つづく", "meaning": "Continuar (intransitivo)" },
+        { "id": "v4_026", "kanji": "続ける", "kana": "つづける", "meaning": "Continuar algo (transitivo)" },
+        { "id": "v4_027", "kanji": "済む", "kana": "すむ", "meaning": "Terminar / Concluir" },
+        { "id": "v4_028", "kana": "スケジュール", "meaning": "Agenda / Horario" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_01",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 1",
+      "requires_count": 4,
+      "items": []
+    }
+    ]
+    },
+  {
+  "block_id": "v4_block_02",
+  "block_title": "Bloque 2: Trabajo, Oficina y Economía",
+  "themes": [
+    {
+      "theme_id": "v4_t05",
+      "theme_title": "Entorno Laboral y Puestos",
+      "items": [
+        { "id": "v4_029", "kanji": "事務所", "kana": "じむしょ", "meaning": "Oficina / Despacho" },
+        { "id": "v4_030", "kanji": "工場", "kana": "こうじょう", "meaning": "Fábrica" },
+        { "id": "v4_031", "kanji": "社長", "kana": "しゃちょう", "meaning": "Presidente de empresa" },
+        { "id": "v4_032", "kanji": "部長", "kana": "ぶちょう", "meaning": "Jefe de departamento" },
+        { "id": "v4_033", "kanji": "課長", "kana": "かちょう", "meaning": "Jefe de sección" },
+        { "id": "v4_034", "kanji": "店員", "kana": "てんいん", "meaning": "Dependiente de tienda" },
+        { "id": "v4_035", "kana": "アルバイト", "meaning": "Trabajo a tiempo parcial" }
+      ]
+    },
+    {
+      "theme_id": "v4_t06",
+      "theme_title": "Gestión, Reuniones y Carrera",
+      "items": [
+        { "id": "v4_036", "kanji": "会議", "kana": "かいぎ", "meaning": "Reunión / Conferencia" },
+        { "id": "v4_037", "kanji": "相談", "kana": "そうだん", "meaning": "Consulta / Consejo" },
+        { "id": "v4_038", "kanji": "連絡", "kana": "れんらく", "meaning": "Contacto / Comunicación" },
+        { "id": "v4_039", "kanji": "受付", "kana": "うけつけ", "meaning": "Recepción / Mostrador" },
+        { "id": "v4_040", "kanji": "経験", "kana": "けいけん", "meaning": "Experiencia" },
+        { "id": "v4_041", "kanji": "貿易", "kana": "ぼうえき", "meaning": "Comercio exterior" },
+        { "id": "v4_042", "kanji": "産業", "kana": "さんぎょう", "meaning": "Industria" }
+      ]
+    },
+    {
+      "theme_id": "v4_t07",
+      "theme_title": "Dinero, Precios y Comercio",
+      "items": [
+        { "id": "v4_043", "kanji": "経済", "kana": "けいざい", "meaning": "Economía" },
+        { "id": "v4_044", "kanji": "値段", "kana": "ねだん", "meaning": "Precio" },
+        { "id": "v4_045", "kanji": "お釣り", "kana": "おつり", "meaning": "Cambio / Vuelto" },
+        { "id": "v4_046", "kanji": "払う", "kana": "はらう", "meaning": "Pagar" },
+        { "id": "v4_047", "kanji": "貯金", "kana": "ちょきん", "meaning": "Ahorros" },
+        { "id": "v4_048", "kanji": "無料", "kana": "むりょう", "meaning": "Gratis / Gratuito" },
+        { "id": "v4_049", "kanji": "品物", "kana": "しなもの", "meaning": "Artículo / Mercancía" }
+      ]
+    },
+    {
+      "theme_id": "v4_t08",
+      "theme_title": "Industria, Técnica y Sociedad",
+      "items": [
+        { "id": "v4_050", "kanji": "職業", "kana": "しょくぎょう", "meaning": "Profesión / Ocupación" },
+        { "id": "v4_051", "kanji": "輸出", "kana": "ゆしゅつ", "meaning": "Exportación" },
+        { "id": "v4_052", "kanji": "輸入", "kana": "ゆにゅう", "meaning": "Importación" },
+        { "id": "v4_053", "kanji": "生産", "kana": "せいさん", "meaning": "Producción" },
+        { "id": "v4_054", "kanji": "技術", "kana": "ぎじゅつ", "meaning": "Técnica / Tecnología" },
+        { "id": "v4_055", "kanji": "社会", "kana": "しゃかい", "meaning": "Sociedad" },
+        { "id": "v4_056", "kana": "パソコン", "meaning": "Ordenador / PC" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_02",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 2",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_03",
+  "block_title": "Bloque 3: Educación, Estudio y Ciencia",
+  "themes": [
+    {
+      "theme_id": "v4_t09",
+      "theme_title": "Centros y Vida Escolar",
+      "items": [
+        { "id": "v4_057", "kanji": "小学校", "kana": "しょうがっこう", "meaning": "Escuela primaria" },
+        { "id": "v4_058", "kanji": "中学校", "kana": "ちゅうがっこう", "meaning": "Escuela secundaria" },
+        { "id": "v4_059", "kanji": "高校", "kana": "こうこう", "meaning": "Instituto / Bachillerato" },
+        { "id": "v4_060", "kanji": "入学", "kana": "にゅうがく", "meaning": "Ingreso escolar / Matriculación" },
+        { "id": "v4_061", "kanji": "卒業", "kana": "そつぎょう", "meaning": "Graduación" },
+        { "id": "v4_062", "kanji": "留学", "kana": "りゅうがく", "meaning": "Estudios en el extranjero" },
+        { "id": "v4_063", "kanji": "教育", "kana": "きょういく", "meaning": "Educación" }
+      ]
+    },
+    {
+      "theme_id": "v4_t10",
+      "theme_title": "Estudio, Repaso y Materias",
+      "items": [
+        { "id": "v4_064", "kanji": "予習", "kana": "よしゅう", "meaning": "Preparación de la clase" },
+        { "id": "v4_065", "kanji": "復習", "kana": "ふくしゅう", "meaning": "Repaso" },
+        { "id": "v4_066", "kanji": "研究", "kana": "けんきゅう", "meaning": "Investigación" },
+        { "id": "v4_067", "kanji": "専門", "kana": "せんもん", "meaning": "Especialidad" },
+        { "id": "v4_068", "kanji": "歴史", "kana": "れきし", "meaning": "Historia" },
+        { "id": "v4_069", "kanji": "文学", "kana": "ぶんがく", "meaning": "Literatura" },
+        { "id": "v4_070", "kanji": "地理", "kana": "ちり", "meaning": "Geografía" }
+      ]
+    },
+    {
+      "theme_id": "v4_t11",
+      "theme_title": "Ciencia, Lengua y Conocimiento",
+      "items": [
+        { "id": "v4_071", "kanji": "科学", "kana": "かがく", "meaning": "Ciencia" },
+        { "id": "v4_072", "kanji": "数学", "kana": "すうがく", "meaning": "Matemáticas" },
+        { "id": "v4_073", "kanji": "医学", "kana": "いがく", "meaning": "Medicina (ciencia)" },
+        { "id": "v4_074", "kanji": "文法", "kana": "ぶんぽう", "meaning": "Gramática" },
+        { "id": "v4_075", "kanji": "発音", "kana": "はつおん", "meaning": "Pronunciación" },
+        { "id": "v4_076", "kanji": "意味", "kana": "いみ", "meaning": "Significado" },
+        { "id": "v4_077", "kanji": "翻訳", "kana": "ほんやく", "meaning": "Traducción" }
+      ]
+    },
+    {
+      "theme_id": "v4_t12",
+      "theme_title": "Análisis, Causas y Comprobación",
+      "items": [
+        { "id": "v4_078", "kanji": "説明", "kana": "せつめい", "meaning": "Explicación" },
+        { "id": "v4_079", "kanji": "理由", "kana": "りゆう", "meaning": "Razón / Motivo" },
+        { "id": "v4_080", "kanji": "原因", "kana": "げんいん", "meaning": "Causa" },
+        { "id": "v4_081", "kanji": "調べる", "kana": "しらべる", "meaning": "Investigar / Consultar" },
+        { "id": "v4_082", "kanji": "比べる", "kana": "くらべる", "meaning": "Comparar" },
+        { "id": "v4_083", "kanji": "間違える", "kana": "まちがえる", "meaning": "Equivocarse / Cometer un error" },
+        { "id": "v4_084", "kana": "テキスト", "meaning": "Libro de texto" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_03",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 3",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_04",
+  "block_title": "Bloque 4: Familia, Personas y Relaciones",
+  "themes": [
+    {
+      "theme_id": "v4_t13",
+      "theme_title": "Familia y Parentesco",
+      "items": [
+        { "id": "v4_085", "kanji": "親", "kana": "おや", "meaning": "Padres / Progenitores" },
+        { "id": "v4_086", "kanji": "息子", "kana": "むすこ", "meaning": "Hijo (propio)" },
+        { "id": "v4_087", "kanji": "娘", "kana": "むすめ", "meaning": "Hija (propia)" },
+        { "id": "v4_088", "kanji": "姉妹", "kana": "しまい", "meaning": "Hermanas" },
+        { "id": "v4_089", "kanji": "赤ちゃん", "kana": "あかちゃん", "meaning": "Bebé" },
+        { "id": "v4_090", "kanji": "孫", "kana": "まご", "meaning": "Nieto / Nieta" },
+        { "id": "v4_091", "kanji": "親戚", "kana": "しんせき", "meaning": "Pariente / Familiar" }
+      ]
+    },
+    {
+      "theme_id": "v4_t14",
+      "theme_title": "Personas y Perfiles",
+      "items": [
+        { "id": "v4_092", "kanji": "男性", "kana": "だんせい", "meaning": "Hombre / Género masculino" },
+        { "id": "v4_093", "kanji": "女性", "kana": "じょせい", "meaning": "Mujer / Género femenino" },
+        { "id": "v4_094", "kanji": "彼女", "kana": "かのじょ", "meaning": "Ella / Novia" },
+        { "id": "v4_095", "kanji": "彼", "kana": "かれ", "meaning": "Él / Novio" },
+        { "id": "v4_096", "kanji": "自分", "kana": "じぶん", "meaning": "Uno mismo / Sí mismo" },
+        { "id": "v4_097", "kanji": "人口", "kana": "じんこう", "meaning": "Población" },
+        { "id": "v4_098", "kanji": "先輩", "kana": "せんぱい", "meaning": "Compañero mayor / Veterano" }
+      ]
+    },
+    {
+      "theme_id": "v4_t15",
+      "theme_title": "Relaciones y Trato Social",
+      "items": [
+        { "id": "v4_099", "kanji": "関係", "kana": "かんけい", "meaning": "Relación / Conexión" },
+        { "id": "v4_100", "kanji": "紹介", "kana": "しょうかい", "meaning": "Presentación" },
+        { "id": "v4_101", "kanji": "招待", "kana": "しょうたい", "meaning": "Invitación" },
+        { "id": "v4_102", "kana": "あいさつ", "meaning": "Saludo" },
+        { "id": "v4_103", "kanji": "世話", "kana": "せわ", "meaning": "Cuidado / Atención" },
+        { "id": "v4_104", "kanji": "親切", "kana": "しんせつ", "meaning": "Amable / Atento" },
+        { "id": "v4_105", "kanji": "丁寧", "kana": "ていねい", "meaning": "Educado / Cortés" }
+      ]
+    },
+    {
+      "theme_id": "v4_t16",
+      "theme_title": "Visitas, Regalos y Cortesía",
+      "items": [
+        { "id": "v4_106", "kanji": "お祝い", "kana": "おいわい", "meaning": "Celebración / Felicitación" },
+        { "id": "v4_107", "kanji": "お見舞い", "kana": "おみまい", "meaning": "Visita a un enfermo" },
+        { "id": "v4_108", "kanji": "お礼", "kana": "おれい", "meaning": "Agradecimiento / Obsequio de gratitud" },
+        { "id": "v4_109", "kanji": "贈り物", "kana": "おくりもの", "meaning": "Regalo / Obsequio" },
+        { "id": "v4_110", "kanji": "お土産", "kana": "おみやげ", "meaning": "Recuerdo / Souvenir" },
+        { "id": "v4_111", "kanji": "訪ねる", "kana": "たずねる", "meaning": "Visitar (a alguien)" },
+        { "id": "v4_112", "kanji": "迎える", "kana": "むかえる", "meaning": "Recibir / Ir a recoger" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_04",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 4",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_05",
+  "block_title": "Bloque 5: Casa, Vivienda y Mobiliario",
+  "themes": [
+    {
+      "theme_id": "v4_t17",
+      "theme_title": "Vivienda y Partes de la Casa",
+      "items": [
+        { "id": "v4_113", "kanji": "屋根", "kana": "やね", "meaning": "Tejado / Techo" },
+        { "id": "v4_114", "kanji": "壁", "kana": "かべ", "meaning": "Pared / Muro" },
+        { "id": "v4_115", "kanji": "畳", "kana": "たたみ", "meaning": "Tatami" },
+        { "id": "v4_116", "kanji": "押し入れ", "kana": "おしいれ", "meaning": "Armario empotrado japonés" },
+        { "id": "v4_117", "kanji": "屋上", "kana": "おくじょう", "meaning": "Azotea" },
+        { "id": "v4_118", "kanji": "下宿", "kana": "げしゅく", "meaning": "Pensión / Alojamiento" },
+        { "id": "v4_119", "kanji": "引っ越し", "kana": "ひっこし", "meaning": "Mudanza" }
+      ]
+    },
+    {
+      "theme_id": "v4_t18",
+      "theme_title": "Muebles y Objetos del Hogar",
+      "items": [
+        { "id": "v4_120", "kanji": "布団", "kana": "ふとん", "meaning": "Futón" },
+        { "id": "v4_121", "kanji": "鏡", "kana": "かがみ", "meaning": "Espejo" },
+        { "id": "v4_122", "kanji": "引き出し", "kana": "ひきだし", "meaning": "Cajón" },
+        { "id": "v4_123", "kanji": "棚", "kana": "たな", "meaning": "Estante / Estantería" },
+        { "id": "v4_124", "kana": "カーテン", "meaning": "Cortina" },
+        { "id": "v4_125", "kana": "ガラス", "meaning": "Vidrio / Cristal" },
+        { "id": "v4_126", "kanji": "人形", "kana": "にんぎょう", "meaning": "Muñeco / Muñeca" }
+      ]
+    },
+    {
+      "theme_id": "v4_t19",
+      "theme_title": "Suministros y Utensilios",
+      "items": [
+        { "id": "v4_127", "kanji": "水道", "kana": "すいどう", "meaning": "Agua corriente / Suministro de agua" },
+        { "id": "v4_128", "kana": "ガス", "meaning": "Gas" },
+        { "id": "v4_129", "kanji": "冷房", "kana": "れいぼう", "meaning": "Aire acondicionado (frío)" },
+        { "id": "v4_130", "kanji": "暖房", "kana": "だんぼう", "meaning": "Calefacción" },
+        { "id": "v4_131", "kanji": "電灯", "kana": "でんとう", "meaning": "Luz eléctrica / Lámpara" },
+        { "id": "v4_132", "kanji": "道具", "kana": "どうぐ", "meaning": "Herramienta / Utensilio" },
+        { "id": "v4_133", "kanji": "袋", "kana": "ふくろ", "meaning": "Bolsa / Saco" }
+      ]
+    },
+    {
+      "theme_id": "v4_t20",
+      "theme_title": "Tareas y Mantenimiento Doméstico",
+      "items": [
+        { "id": "v4_134", "kanji": "片付ける", "kana": "かたづける", "meaning": "Ordenar / Recoger" },
+        { "id": "v4_135", "kanji": "捨てる", "kana": "すてる", "meaning": "Tirar / Desechar" },
+        { "id": "v4_136", "kanji": "拭く", "kana": "ふく", "meaning": "Limpiar (con paño) / Secar" },
+        { "id": "v4_137", "kanji": "汚れる", "kana": "よごれる", "meaning": "Ensuciarse" },
+        { "id": "v4_138", "kanji": "壊れる", "kana": "こわれる", "meaning": "Romperse / Averiarse" },
+        { "id": "v4_139", "kanji": "直す", "kana": "なおす", "meaning": "Reparar / Arreglar" },
+        { "id": "v4_140", "kanji": "沸かす", "kana": "わかす", "meaning": "Hervir (agua)" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_05",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 5",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_06",
+  "block_title": "Bloque 6: Ciudad, Edificios e Infraestructura",
+  "themes": [
+    {
+      "theme_id": "v4_t21",
+      "theme_title": "Edificios e Instituciones",
+      "items": [
+        { "id": "v4_141", "kanji": "建物", "kana": "たてもの", "meaning": "Edificio / Construcción" },
+        { "id": "v4_142", "kanji": "旅館", "kana": "りょかん", "meaning": "Posada tradicional japonesa" },
+        { "id": "v4_143", "kanji": "美術館", "kana": "びじゅつかん", "meaning": "Museo de arte" },
+        { "id": "v4_144", "kanji": "神社", "kana": "じんじゃ", "meaning": "Santuario sintoísta" },
+        { "id": "v4_145", "kanji": "お寺", "kana": "おてら", "meaning": "Templo budista" },
+        { "id": "v4_146", "kanji": "教会", "kana": "きょうかい", "meaning": "Iglesia" },
+        { "id": "v4_147", "kanji": "警察", "kana": "けいさつ", "meaning": "Policía / Comisaría" }
+      ]
+    },
+    {
+      "theme_id": "v4_t22",
+      "theme_title": "Comercios y Espacios Públicos",
+      "items": [
+        { "id": "v4_148", "kanji": "売り場", "kana": "うりば", "meaning": "Sección de ventas / Mostrador" },
+        { "id": "v4_149", "kanji": "広場", "kana": "ひろば", "meaning": "Plaza / Explanada" },
+        { "id": "v4_150", "kanji": "動物園", "kana": "どうぶつえん", "meaning": "Zoológico" },
+        { "id": "v4_151", "kanji": "駐車場", "kana": "ちゅうしゃじょう", "meaning": "Aparcamiento / Estacionamiento" },
+        { "id": "v4_152", "kanji": "会場", "kana": "かいじょう", "meaning": "Recinto / Lugar del evento" },
+        { "id": "v4_153", "kana": "スーパー", "meaning": "Supermercado" },
+        { "id": "v4_154", "kana": "ビル", "meaning": "Edificio (de oficinas / moderno)" }
+      ]
+    },
+    {
+      "theme_id": "v4_t23",
+      "theme_title": "Calles, Zonas y Ubicación",
+      "items": [
+        { "id": "v4_155", "kanji": "通り", "kana": "とおり", "meaning": "Calle / Avenida" },
+        { "id": "v4_156", "kanji": "坂", "kana": "さか", "meaning": "Cuesta / Pendiente" },
+        { "id": "v4_157", "kanji": "近所", "kana": "きんじょ", "meaning": "Vecindario / Alrededores" },
+        { "id": "v4_158", "kanji": "田舎", "kana": "いなか", "meaning": "Campo / Zona rural" },
+        { "id": "v4_159", "kanji": "郊外", "kana": "こうがい", "meaning": "Afueras / Suburbios" },
+        { "id": "v4_160", "kanji": "場所", "kana": "ばしょ", "meaning": "Lugar / Sitio" },
+        { "id": "v4_161", "kanji": "住所", "kana": "じゅうしょ", "meaning": "Dirección (postal)" }
+      ]
+    },
+    {
+      "theme_id": "v4_t24",
+      "theme_title": "Infraestructura y Accesos",
+      "items": [
+        { "id": "v4_162", "kanji": "港", "kana": "みなと", "meaning": "Puerto" },
+        { "id": "v4_163", "kanji": "空港", "kana": "くうこう", "meaning": "Aeropuerto" },
+        { "id": "v4_164", "kanji": "地下", "kana": "ちか", "meaning": "Sótano / Subterráneo" },
+        { "id": "v4_165", "kana": "エスカレーター", "meaning": "Escalera mecánica" },
+        { "id": "v4_166", "kana": "ガソリンスタンド", "meaning": "Gasolinera" },
+        { "id": "v4_167", "kanji": "建てる", "kana": "たてる", "meaning": "Construir / Edificar" },
+        { "id": "v4_168", "kanji": "込む", "kana": "こむ", "meaning": "Estar lleno / Abarrotado" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_06",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 6",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_07",
+  "block_title": "Bloque 7: Transporte, Viajes y Tráfico",
+  "themes": [
+    {
+      "theme_id": "v4_t25",
+      "theme_title": "Medios de Transporte y Trenes",
+      "items": [
+        { "id": "v4_169", "kanji": "交通", "kana": "こうつう", "meaning": "Tráfico / Transporte" },
+        { "id": "v4_170", "kanji": "急行", "kana": "きゅうこう", "meaning": "Tren expreso" },
+        { "id": "v4_171", "kanji": "特急", "kana": "とっきゅう", "meaning": "Tren expreso limitado" },
+        { "id": "v4_172", "kanji": "乗り場", "kana": "のりば", "meaning": "Parada / Andén de embarque" },
+        { "id": "v4_173", "kanji": "運転", "kana": "うんてん", "meaning": "Conducción (de un vehículo)" },
+        { "id": "v4_174", "kanji": "運転手", "kana": "うんてんしゅ", "meaning": "Conductor / Chofer" },
+        { "id": "v4_175", "kana": "オートバイ", "meaning": "Motocicleta" }
+      ]
+    },
+    {
+      "theme_id": "v4_t26",
+      "theme_title": "Tráfico, Carreteras y Seguridad",
+      "items": [
+        { "id": "v4_176", "kanji": "事故", "kana": "じこ", "meaning": "Accidente" },
+        { "id": "v4_177", "kanji": "故障", "kana": "こしょう", "meaning": "Avería / Fallo mecánico" },
+        { "id": "v4_178", "kanji": "駐車", "kana": "ちゅうしゃ", "meaning": "Estacionamiento / Aparcar" },
+        { "id": "v4_179", "kanji": "道路", "kana": "どうろ", "meaning": "Carretera / Calzada" },
+        { "id": "v4_180", "kanji": "危険", "kana": "きけん", "meaning": "Peligro / Peligroso" },
+        { "id": "v4_181", "kana": "ガソリン", "meaning": "Gasolina" },
+        { "id": "v4_182", "kana": "トラック", "meaning": "Camión" }
+      ]
+    },
+    {
+      "theme_id": "v4_t27",
+      "theme_title": "Viajes, Turismo y Rutas",
+      "items": [
+        { "id": "v4_183", "kanji": "見物", "kana": "けんぶつ", "meaning": "Turismo / Visita turística" },
+        { "id": "v4_184", "kanji": "案内", "kana": "あんない", "meaning": "Guía / Orientación" },
+        { "id": "v4_185", "kanji": "出発", "kana": "しゅっぱつ", "meaning": "Salida / Partida" },
+        { "id": "v4_186", "kanji": "到着", "kana": "とうちゃく", "meaning": "Llegada" },
+        { "id": "v4_187", "kanji": "飛行場", "kana": "ひこうじょう", "meaning": "Aeródromo / Aeropuerto" },
+        { "id": "v4_188", "kanji": "景色", "kana": "けしき", "meaning": "Paisaje / Vista" },
+        { "id": "v4_189", "kana": "スーツケース", "meaning": "Maleta" }
+      ]
+    },
+    {
+      "theme_id": "v4_t28",
+      "theme_title": "Acciones de Viaje y Desplazamiento",
+      "items": [
+        { "id": "v4_190", "kanji": "乗り換える", "kana": "のりかえる", "meaning": "Hacer transbordo" },
+        { "id": "v4_191", "kanji": "泊まる", "kana": "とまる", "meaning": "Alojarse / Pasar la noche" },
+        { "id": "v4_192", "kanji": "通る", "kana": "とおる", "meaning": "Pasar por / Atravesar" },
+        { "id": "v4_193", "kanji": "運ぶ", "kana": "はこぶ", "meaning": "Transportar / Llevar" },
+        { "id": "v4_194", "kanji": "寄る", "kana": "よる", "meaning": "Pasarse por / Hacer una parada" },
+        { "id": "v4_195", "kanji": "戻る", "kana": "もどる", "meaning": "Regresar / Volver atrás" },
+        { "id": "v4_196", "kanji": "迷う", "kana": "まよう", "meaning": "Perderse / Dudar" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_07",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 7",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_08",
+  "block_title": "Bloque 8: Salud, Cuerpo y Medicina",
+  "themes": [
+    {
+      "theme_id": "v4_t29",
+      "theme_title": "Partes del Cuerpo",
+      "items": [
+        { "id": "v4_197", "kanji": "首", "kana": "くび", "meaning": "Cuello" },
+        { "id": "v4_198", "kanji": "腕", "kana": "うで", "meaning": "Brazo" },
+        { "id": "v4_199", "kanji": "指", "kana": "ゆび", "meaning": "Dedo" },
+        { "id": "v4_200", "kanji": "髪", "kana": "かみ", "meaning": "Pelo / Cabello" },
+        { "id": "v4_201", "kanji": "背中", "kana": "せなか", "meaning": "Espalda" },
+        { "id": "v4_202", "kanji": "血", "kana": "ち", "meaning": "Sangre" },
+        { "id": "v4_203", "kana": "ひげ", "meaning": "Barba / Bigote" }
+      ]
+    },
+    {
+      "theme_id": "v4_t30",
+      "theme_title": "Síntomas y Bienestar",
+      "items": [
+        { "id": "v4_204", "kana": "けが", "meaning": "Herida / Lesión" },
+        { "id": "v4_205", "kanji": "熱", "kana": "ねつ", "meaning": "Fiebre / Calor" },
+        { "id": "v4_206", "kanji": "具合", "kana": "ぐあい", "meaning": "Estado de salud / Condición" },
+        { "id": "v4_207", "kanji": "健康", "kana": "けんこう", "meaning": "Salud / Saludable" },
+        { "id": "v4_208", "kanji": "気分", "kana": "きぶん", "meaning": "Sensación física / Estado de ánimo" },
+        { "id": "v4_209", "kanji": "運動", "kana": "うんどう", "meaning": "Ejercicio físico" },
+        { "id": "v4_210", "kanji": "眠い", "kana": "ねむい", "meaning": "Con sueño / Somnoliento" }
+      ]
+    },
+    {
+      "theme_id": "v4_t31",
+      "theme_title": "Hospital y Atención Médica",
+      "items": [
+        { "id": "v4_211", "kanji": "歯医者", "kana": "はいしゃ", "meaning": "Dentista" },
+        { "id": "v4_212", "kanji": "看護師", "kana": "かんごし", "meaning": "Enfermero / Enfermera" },
+        { "id": "v4_213", "kanji": "入院", "kana": "にゅういん", "meaning": "Hospitalización" },
+        { "id": "v4_214", "kanji": "退院", "kana": "たいいん", "meaning": "Alta hospitalaria" },
+        { "id": "v4_215", "kanji": "注射", "kana": "ちゅうしゃ", "meaning": "Inyección" },
+        { "id": "v4_216", "kanji": "薬局", "kana": "やっきょく", "meaning": "Farmacia" },
+        { "id": "v4_217", "kanji": "救急車", "kana": "きゅうきゅうしゃ", "meaning": "Ambulancia" }
+      ]
+    },
+    {
+      "theme_id": "v4_t32",
+      "theme_title": "Recuperación y Ciclo Vital",
+      "items": [
+        { "id": "v4_218", "kanji": "治る", "kana": "なおる", "meaning": "Curarse / Sanar (intransitivo)" },
+        { "id": "v4_219", "kanji": "治す", "kana": "なおす", "meaning": "Curar / Sanar (transitivo)" },
+        { "id": "v4_220", "kanji": "眠る", "kana": "ねむる", "meaning": "Dormir (profundamente)" },
+        { "id": "v4_221", "kanji": "噛む", "kana": "かむ", "meaning": "Morder / Masticar" },
+        { "id": "v4_222", "kanji": "倒れる", "kana": "たおれる", "meaning": "Desmayarse / Caerse" },
+        { "id": "v4_223", "kanji": "生きる", "kana": "いきる", "meaning": "Vivir" },
+        { "id": "v4_224", "kanji": "亡くなる", "kana": "なくなる", "meaning": "Fallecer (respetuoso)" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_08",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 8",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_09",
+  "block_title": "Bloque 9: Comida, Cocina y Sabores",
+  "themes": [
+    {
+      "theme_id": "v4_t33",
+      "theme_title": "Ingredientes y Alimentos",
+      "items": [
+        { "id": "v4_225", "kanji": "米", "kana": "こめ", "meaning": "Arroz crudo / en grano" },
+        { "id": "v4_226", "kanji": "牛肉", "kana": "ぎゅうにく", "meaning": "Carne de ternera / res" },
+        { "id": "v4_227", "kanji": "豚肉", "kana": "ぶたにく", "meaning": "Carne de cerdo" },
+        { "id": "v4_228", "kanji": "鶏肉", "kana": "とりにく", "meaning": "Carne de pollo" },
+        { "id": "v4_229", "kanji": "豆", "kana": "まめ", "meaning": "Legumbre / Frijol" },
+        { "id": "v4_230", "kanji": "油", "kana": "あぶら", "meaning": "Aceite" },
+        { "id": "v4_231", "kana": "ぶどう", "meaning": "Uva" }
+      ]
+    },
+    {
+      "theme_id": "v4_t34",
+      "theme_title": "Comidas, Sabores y Nutrición",
+      "items": [
+        { "id": "v4_232", "kanji": "食事", "kana": "しょくじ", "meaning": "Comida (dieta / acto de comer)" },
+        { "id": "v4_233", "kanji": "朝食", "kana": "ちょうしょく", "meaning": "Desayuno (formal)" },
+        { "id": "v4_234", "kanji": "夕食", "kana": "ゆうしょく", "meaning": "Cena (formal)" },
+        { "id": "v4_235", "kanji": "材料", "kana": "ざいりょう", "meaning": "Ingrediente / Material" },
+        { "id": "v4_236", "kanji": "栄養", "kana": "えいよう", "meaning": "Nutrición" },
+        { "id": "v4_237", "kanji": "味", "kana": "あじ", "meaning": "Sabor / Gusto" },
+        { "id": "v4_238", "kanji": "匂い", "kana": "におい", "meaning": "Olor / Aroma" }
+      ]
+    },
+    {
+      "theme_id": "v4_t35",
+      "theme_title": "Cocina y Utensilios",
+      "items": [
+        { "id": "v4_239", "kanji": "台所", "kana": "だいどころ", "meaning": "Cocina (habitación)" },
+        { "id": "v4_240", "kanji": "食器", "kana": "しょっき", "meaning": "Vajilla / Utensilios de mesa" },
+        { "id": "v4_241", "kanji": "茶碗", "kana": "ちゃわん", "meaning": "Cuenco para arroz" },
+        { "id": "v4_242", "kanji": "鍋", "kana": "なべ", "meaning": "Olla / Cazuela" },
+        { "id": "v4_243", "kanji": "包丁", "kana": "ほうちょう", "meaning": "Cuchillo de cocina" },
+        { "id": "v4_244", "kana": "フライパン", "meaning": "Sartén" },
+        { "id": "v4_245", "kana": "オーブン", "meaning": "Horno" }
+      ]
+    },
+    {
+      "theme_id": "v4_t36",
+      "theme_title": "Preparación Culinaria",
+      "items": [
+        { "id": "v4_246", "kanji": "焼く", "kana": "やく", "meaning": "Asar / Hornear / Cocinar a la plancha" },
+        { "id": "v4_247", "kanji": "煮る", "kana": "にる", "meaning": "Cocer / Hervir a fuego lento" },
+        { "id": "v4_248", "kanji": "炒める", "kana": "いためる", "meaning": "Saltear / Sofreír" },
+        { "id": "v4_249", "kanji": "揚げる", "kana": "あげる", "meaning": "Freír (en abundante aceite)" },
+        { "id": "v4_250", "kanji": "混ぜる", "kana": "まぜる", "meaning": "Mezclar / Remover" },
+        { "id": "v4_251", "kanji": "残す", "kana": "のこす", "meaning": "Dejar (comida) / Sobrar" },
+        { "id": "v4_252", "kanji": "冷やす", "kana": "ひやす", "meaning": "Enfriar / Refrigerar" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_09",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 9",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_10",
+  "block_title": "Bloque 10: Ropa, Accesorios y Apariencia",
+  "themes": [
+    {
+      "theme_id": "v4_t37",
+      "theme_title": "Prendas de Vestir",
+      "items": [
+        { "id": "v4_253", "kanji": "着物", "kana": "きもの", "meaning": "Kimono" },
+        { "id": "v4_254", "kanji": "制服", "kana": "せいふく", "meaning": "Uniforme" },
+        { "id": "v4_255", "kanji": "下着", "kana": "したぎ", "meaning": "Ropa interior" },
+        { "id": "v4_256", "kanji": "水着", "kana": "みずぎ", "meaning": "Bañador / Traje de baño" },
+        { "id": "v4_257", "kanji": "手袋", "kana": "てぶくろ", "meaning": "Guantes" },
+        { "id": "v4_258", "kana": "スーツ", "meaning": "Traje (de vestir)" },
+        { "id": "v4_259", "kana": "スリッパ", "meaning": "Zapatillas de estar por casa" }
+      ]
+    },
+    {
+      "theme_id": "v4_t38",
+      "theme_title": "Accesorios y Detalles",
+      "items": [
+        { "id": "v4_260", "kanji": "指輪", "kana": "ゆびわ", "meaning": "Anillo" },
+        { "id": "v4_261", "kanji": "紐", "kana": "ひも", "meaning": "Cordón / Cuerda" },
+        { "id": "v4_262", "kana": "ボタン", "meaning": "Botón" },
+        { "id": "v4_263", "kana": "ネックレス", "meaning": "Collar" },
+        { "id": "v4_264", "kana": "マフラー", "meaning": "Bufanda" },
+        { "id": "v4_265", "kana": "ベルト", "meaning": "Cinturón" },
+        { "id": "v4_266", "kana": "サンダル", "meaning": "Sandalias" }
+      ]
+    },
+    {
+      "theme_id": "v4_t39",
+      "theme_title": "Tejidos, Estilo y Aspecto",
+      "items": [
+        { "id": "v4_267", "kanji": "絹", "kana": "きぬ", "meaning": "Seda" },
+        { "id": "v4_268", "kanji": "綿", "kana": "めん", "meaning": "Algodón" },
+        { "id": "v4_269", "kanji": "模様", "kana": "もよう", "meaning": "Estampado / Diseño" },
+        { "id": "v4_270", "kanji": "格好", "kana": "かっこう", "meaning": "Aspecto / Apariencia" },
+        { "id": "v4_271", "kana": "おしゃれ", "meaning": "Elegante / A la moda" },
+        { "id": "v4_272", "kana": "サイズ", "meaning": "Talla / Tamaño" },
+        { "id": "v4_273", "kana": "デザイン", "meaning": "Diseño" }
+      ]
+    },
+    {
+      "theme_id": "v4_t40",
+      "theme_title": "Vestirse y Cuidado Personal",
+      "items": [
+        { "id": "v4_274", "kanji": "着替える", "kana": "きがえる", "meaning": "Cambiarse de ropa" },
+        { "id": "v4_275", "kanji": "似合う", "kana": "にあう", "meaning": "Quedar bien / Sentar bien" },
+        { "id": "v4_276", "kanji": "汚す", "kana": "よごす", "meaning": "Ensuciar / Manchar" },
+        { "id": "v4_277", "kanji": "乾く", "kana": "かわく", "meaning": "Secarse (intransitivo)" },
+        { "id": "v4_278", "kanji": "乾かす", "kana": "かわかす", "meaning": "Secar (transitivo)" },
+        { "id": "v4_279", "kanji": "お化粧", "kana": "おけしょう", "meaning": "Maquillaje" },
+        { "id": "v4_280", "kanji": "剃る", "kana": "そる", "meaning": "Afeitarse / Rasurar" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_10",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 10",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_11",
+  "block_title": "Bloque 11: Naturaleza, Clima y Geografía",
+  "themes": [
+    {
+      "theme_id": "v4_t41",
+      "theme_title": "Geografía y Paisaje",
+      "items": [
+        { "id": "v4_281", "kanji": "島", "kana": "しま", "meaning": "Isla" },
+        { "id": "v4_282", "kanji": "森", "kana": "もり", "meaning": "Bosque" },
+        { "id": "v4_283", "kanji": "林", "kana": "はやし", "meaning": "Arboleda / Bosque pequeño" },
+        { "id": "v4_284", "kanji": "湖", "kana": "みずうみ", "meaning": "Lago" },
+        { "id": "v4_285", "kanji": "海岸", "kana": "かいがん", "meaning": "Costa / Litoral" },
+        { "id": "v4_286", "kanji": "石", "kana": "いし", "meaning": "Piedra" },
+        { "id": "v4_287", "kanji": "土", "kana": "つち", "meaning": "Tierra / Suelo" }
+      ]
+    },
+    {
+      "theme_id": "v4_t42",
+      "theme_title": "Clima y Fenómenos Atmosféricos",
+      "items": [
+        { "id": "v4_288", "kanji": "台風", "kana": "たいふう", "meaning": "Tifón" },
+        { "id": "v4_289", "kanji": "雷", "kana": "かみなり", "meaning": "Trueno / Rayo" },
+        { "id": "v4_290", "kanji": "気温", "kana": "きおん", "meaning": "Temperatura ambiental" },
+        { "id": "v4_291", "kanji": "氷", "kana": "こおり", "meaning": "Hielo" },
+        { "id": "v4_292", "kanji": "空気", "kana": "くうき", "meaning": "Aire / Atmósfera" },
+        { "id": "v4_293", "kanji": "光", "kana": "ひかり", "meaning": "Luz / Resplandor" },
+        { "id": "v4_294", "kanji": "太陽", "kana": "たいよう", "meaning": "Sol" }
+      ]
+    },
+    {
+      "theme_id": "v4_t43",
+      "theme_title": "Plantas, Animales y Seres Vivos",
+      "items": [
+        { "id": "v4_295", "kanji": "草", "kana": "くさ", "meaning": "Hierba / Césped" },
+        { "id": "v4_296", "kanji": "葉", "kana": "は", "meaning": "Hoja (de planta)" },
+        { "id": "v4_297", "kanji": "枝", "kana": "えだ", "meaning": "Rama" },
+        { "id": "v4_298", "kanji": "植物", "kana": "しょくぶつ", "meaning": "Planta / Vegetación" },
+        { "id": "v4_299", "kanji": "虫", "kana": "むし", "meaning": "Insecto / Bicho" },
+        { "id": "v4_300", "kanji": "馬", "kana": "うま", "meaning": "Caballo" },
+        { "id": "v4_301", "kanji": "牛", "kana": "うし", "meaning": "Vaca / Toro" }
+      ]
+    },
+    {
+      "theme_id": "v4_t44",
+      "theme_title": "Entorno Natural y Acciones",
+      "items": [
+        { "id": "v4_302", "kanji": "自然", "kana": "しぜん", "meaning": "Naturaleza" },
+        { "id": "v4_303", "kanji": "世界", "kana": "せかい", "meaning": "Mundo" },
+        { "id": "v4_304", "kanji": "地震", "kana": "じしん", "meaning": "Terremoto" },
+        { "id": "v4_305", "kanji": "火事", "kana": "かじ", "meaning": "Incendio" },
+        { "id": "v4_306", "kanji": "咲く", "kana": "さく", "meaning": "Florecer" },
+        { "id": "v4_307", "kanji": "吹く", "kana": "ふく", "meaning": "Soplar (el viento)" },
+        { "id": "v4_308", "kanji": "流れる", "kana": "ながれる", "meaning": "Fluir / Correr (el agua)" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_11",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 11",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_12",
+  "block_title": "Bloque 12: Cultura, Ocio y Entretenimiento",
+  "themes": [
+    {
+      "theme_id": "v4_t45",
+      "theme_title": "Arte, Música y Literatura",
+      "items": [
+        { "id": "v4_309", "kanji": "文化", "kana": "ぶんか", "meaning": "Cultura" },
+        { "id": "v4_310", "kanji": "芸術", "kana": "げいじゅつ", "meaning": "Arte / Bellas artes" },
+        { "id": "v4_311", "kanji": "小説", "kana": "しょうせつ", "meaning": "Novela" },
+        { "id": "v4_312", "kanji": "漫画", "kana": "まんが", "meaning": "Cómic / Manga" },
+        { "id": "v4_313", "kanji": "展覧会", "kana": "てんらんかい", "meaning": "Exposición" },
+        { "id": "v4_314", "kana": "コンサート", "meaning": "Concierto" },
+        { "id": "v4_315", "kana": "ピアノ", "meaning": "Piano" }
+      ]
+    },
+    {
+      "theme_id": "v4_t46",
+      "theme_title": "Deportes y Competición",
+      "items": [
+        { "id": "v4_316", "kanji": "試合", "kana": "しあい", "meaning": "Partido / Competición" },
+        { "id": "v4_317", "kanji": "柔道", "kana": "じゅうどう", "meaning": "Judo" },
+        { "id": "v4_318", "kanji": "水泳", "kana": "すいえい", "meaning": "Natación" },
+        { "id": "v4_319", "kanji": "釣り", "kana": "つり", "meaning": "Pesca" },
+        { "id": "v4_320", "kana": "テニス", "meaning": "Tenis" },
+        { "id": "v4_321", "kanji": "勝つ", "kana": "かつ", "meaning": "Ganar" },
+        { "id": "v4_322", "kanji": "負ける", "kana": "まける", "meaning": "Perder" }
+      ]
+    },
+    {
+      "theme_id": "v4_t47",
+      "theme_title": "Festivales, Tradición y Pasatiempos",
+      "items": [
+        { "id": "v4_323", "kanji": "趣味", "kana": "しゅみ", "meaning": "Afición / Pasatiempo" },
+        { "id": "v4_324", "kanji": "お祭り", "kana": "おまつり", "meaning": "Festival tradicional" },
+        { "id": "v4_325", "kanji": "花火", "kana": "はなび", "meaning": "Fuegos artificiales" },
+        { "id": "v4_326", "kanji": "正月", "kana": "しょうがつ", "meaning": "Año Nuevo" },
+        { "id": "v4_327", "kanji": "習慣", "kana": "しゅうかん", "meaning": "Costumbre / Hábito" },
+        { "id": "v4_328", "kanji": "伝統", "kana": "でんとう", "meaning": "Tradición" },
+        { "id": "v4_329", "kanji": "遊び", "kana": "あそび", "meaning": "Juego / Diversión" }
+      ]
+    },
+    {
+      "theme_id": "v4_t48",
+      "theme_title": "Espectáculos y Acciones de Ocio",
+      "items": [
+        { "id": "v4_330", "kanji": "番組", "kana": "ばんぐみ", "meaning": "Programa (de TV o radio)" },
+        { "id": "v4_331", "kanji": "劇場", "kana": "げきじょう", "meaning": "Teatro (edificio)" },
+        { "id": "v4_332", "kanji": "踊り", "kana": "おどり", "meaning": "Baile / Danza" },
+        { "id": "v4_333", "kanji": "踊る", "kana": "おどる", "meaning": "Bailar" },
+        { "id": "v4_334", "kanji": "集める", "kana": "あつめる", "meaning": "Coleccionar / Reunir" },
+        { "id": "v4_335", "kanji": "楽しむ", "kana": "たのしむ", "meaning": "Disfrutar / Divertirse" },
+        { "id": "v4_336", "kana": "ゲーム", "meaning": "Videojuego / Juego" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_12",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 12",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_13",
+  "block_title": "Bloque 13: Comunicación, Medios y Tecnología",
+  "themes": [
+    {
+      "theme_id": "v4_t49",
+      "theme_title": "Medios y Prensa",
+      "items": [
+        { "id": "v4_337", "kanji": "放送", "kana": "ほうそう", "meaning": "Emisión / Transmisión" },
+        { "id": "v4_338", "kanji": "記事", "kana": "きじ", "meaning": "Artículo (de prensa)" },
+        { "id": "v4_339", "kanji": "広告", "kana": "こうこく", "meaning": "Anuncio / Publicidad" },
+        { "id": "v4_340", "kanji": "情報", "kana": "じょうほう", "meaning": "Información" },
+        { "id": "v4_341", "kanji": "週刊誌", "kana": "しゅうかんし", "meaning": "Revista semanal" },
+        { "id": "v4_342", "kanji": "出版", "kana": "しゅっぱん", "meaning": "Publicación / Edición" },
+        { "id": "v4_343", "kana": "編集", "kana": "へんしゅう", "meaning": "Edición / Redacción" }
+      ]
+    },
+    {
+      "theme_id": "v4_t50",
+      "theme_title": "Correo y Telecomunicaciones",
+      "items": [
+        { "id": "v4_344", "kanji": "小包", "kana": "こづつみ", "meaning": "Paquete postal" },
+        { "id": "v4_345", "kanji": "返事", "kana": "へんじ", "meaning": "Respuesta / Contestación" },
+        { "id": "v4_346", "kanji": "伝言", "kana": "でんごん", "meaning": "Recado / Mensaje" },
+        { "id": "v4_347", "kanji": "問い合わせ", "kana": "といあわせ", "meaning": "Consulta / Solicitud de información" },
+        { "id": "v4_348", "kanji": "連絡先", "kana": "れんらくさき", "meaning": "Datos de contacto" },
+        { "id": "v4_349", "kana": "ファックス", "meaning": "Fax" },
+        { "id": "v4_350", "kana": "メール", "meaning": "Correo electrónico / Mensaje" }
+      ]
+    },
+    {
+      "theme_id": "v4_t51",
+      "theme_title": "Tecnología y Dispositivos",
+      "items": [
+        { "id": "v4_351", "kanji": "機械", "kana": "きかい", "meaning": "Máquina / Aparato" },
+        { "id": "v4_352", "kanji": "画面", "kana": "がめん", "meaning": "Pantalla" },
+        { "id": "v4_353", "kanji": "電源", "kana": "でんげん", "meaning": "Fuente de alimentación / Encendido" },
+        { "id": "v4_354", "kanji": "電池", "kana": "でんち", "meaning": "Pila / Batería" },
+        { "id": "v4_355", "kana": "インターネット", "meaning": "Internet" },
+        { "id": "v4_356", "kana": "ソフト", "meaning": "Software / Programa" },
+        { "id": "v4_357", "kana": "データ", "meaning": "Datos" }
+      ]
+    },
+    {
+      "theme_id": "v4_t52",
+      "theme_title": "Uso Digital y Acciones",
+      "items": [
+        { "id": "v4_358", "kanji": "押す", "kana": "おす", "meaning": "Pulsar / Presionar / Empujar" },
+        { "id": "v4_359", "kanji": "鳴る", "kana": "なる", "meaning": "Sonar (teléfono, timbre)" },
+        { "id": "v4_360", "kanji": "伝える", "kana": "つたえる", "meaning": "Transmitir / Comunicar (un mensaje)" },
+        { "id": "v4_361", "kanji": "届く", "kana": "とどく", "meaning": "Llegar / Recibirse (paquete, mensaje)" },
+        { "id": "v4_362", "kanji": "届ける", "kana": "とどける", "meaning": "Entregar / Hacer llegar" },
+        { "id": "v4_363", "kanji": "探す", "kana": "さがす", "meaning": "Buscar" },
+        { "id": "v4_364", "kanji": "映る", "kana": "うつる", "meaning": "Reflejarse / Proyectarse en pantalla" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_13",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 13",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_14",
+  "block_title": "Bloque 14: Sociedad, Normas y Seguridad",
+  "themes": [
+    {
+      "theme_id": "v4_t53",
+      "theme_title": "Normas, Reglas y Prohibiciones",
+      "items": [
+        { "id": "v4_365", "kanji": "規則", "kana": "きそく", "meaning": "Regla / Reglamento" },
+        { "id": "v4_366", "kanji": "法律", "kana": "ほうりつ", "meaning": "Ley" },
+        { "id": "v4_367", "kanji": "禁止", "kana": "きんし", "meaning": "Prohibición" },
+        { "id": "v4_368", "kanji": "自由", "kana": "じゆう", "meaning": "Libertad / Libre" },
+        { "id": "v4_369", "kanji": "約束", "kana": "やくそく", "meaning": "Compromiso / Acuerdo" },
+        { "id": "v4_370", "kanji": "守る", "kana": "まもる", "meaning": "Cumplir (normas) / Proteger" },
+        { "id": "v4_371", "kanji": "ルール", "meaning": "Norma / Regla" }
+      ]
+    },
+    {
+      "theme_id": "v4_t54",
+      "theme_title": "Seguridad, Riesgos y Emergencias",
+      "items": [
+        { "id": "v4_372", "kanji": "安全", "kana": "あんぜん", "meaning": "Seguridad / Seguro" },
+        { "id": "v4_373", "kanji": "注意", "kana": "ちゅうい", "meaning": "Precaución / Atención / Advertencia" },
+        { "id": "v4_374", "kanji": "泥棒", "kana": "どろぼう", "meaning": "Ladrón" },
+        { "id": "v4_375", "kanji": "戦争", "kana": "せんそう", "meaning": "Guerra" },
+        { "id": "v4_376", "kanji": "平和", "kana": "へいわ", "meaning": "Paz" },
+        { "id": "v4_377", "kanji": "盗む", "kana": "ぬすむ", "meaning": "Robar" },
+        { "id": "v4_378", "kanji": "逃げる", "kana": "にげる", "meaning": "Huir / Escapar" }
+      ]
+    },
+    {
+      "theme_id": "v4_t55",
+      "theme_title": "Política, Estado y Asuntos Públicos",
+      "items": [
+        { "id": "v4_379", "kanji": "政治", "kana": "せいじ", "meaning": "Política" },
+        { "id": "v4_380", "kanji": "国際", "kana": "こくさい", "meaning": "Internacional" },
+        { "id": "v4_381", "kanji": "市民", "kana": "しみん", "meaning": "Ciudadano" },
+        { "id": "v4_382", "kanji": "会議室", "kana": "かいぎしつ", "meaning": "Sala de reuniones / juntas" },
+        { "id": "v4_383", "kanji": "選挙", "kana": "せんきょ", "meaning": "Elecciones" },
+        { "id": "v4_384", "kanji": "税金", "kana": "ぜいきん", "meaning": "Impuestos" },
+        { "id": "v4_385", "kanji": "ニュース", "meaning": "Noticias" }
+      ]
+    },
+    {
+      "theme_id": "v4_t56",
+      "theme_title": "Problemas, Ayuda y Convivencia",
+      "items": [
+        { "id": "v4_386", "kanji": "事件", "kana": "じけん", "meaning": "Incidente / Caso" },
+        { "id": "v4_387", "kanji": "問題", "kana": "もんだい", "meaning": "Problema / Cuestión" },
+        { "id": "v4_388", "kanji": "失敗", "kana": "しっぱい", "meaning": "Fracaso / Fallo" },
+        { "id": "v4_389", "kanji": "成功", "kana": "せいこう", "meaning": "Éxito" },
+        { "id": "v4_390", "kanji": "助ける", "kana": "たすける", "meaning": "Ayudar / Rescatar" },
+        { "id": "v4_391", "kanji": "困る", "kana": "こまる", "meaning": "Estar en apuros / Tener problemas" },
+        { "id": "v4_392", "kanji": "謝る", "kana": "あやまる", "meaning": "Disculparse / Pedir perdón" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_14",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 14",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_15",
+  "block_title": "Bloque 15: Emociones, Carácter y Pensamiento",
+  "themes": [
+    {
+      "theme_id": "v4_t57",
+      "theme_title": "Emociones y Sentimientos",
+      "items": [
+        { "id": "v4_393", "kanji": "安心", "kana": "あんしん", "meaning": "Alivio / Tranquilidad" },
+        { "id": "v4_394", "kanji": "心配", "kana": "しんぱい", "meaning": "Preocupación" },
+        { "id": "v4_395", "kanji": "喜ぶ", "kana": "よろこぶ", "meaning": "Alegrarse / Ponerse contento" },
+        { "id": "v4_396", "kanji": "怒る", "kana": "おこる", "meaning": "Enfadarse / Enojarse" },
+        { "id": "v4_397", "kanji": "泣く", "kana": "なく", "meaning": "Llorar" },
+        { "id": "v4_398", "kanji": "笑う", "kana": "わらう", "meaning": "Reír / Sonreír" },
+        { "id": "v4_399", "kanji": "驚く", "kana": "おどろく", "meaning": "Sorprenderse / Asustarse" }
+      ]
+    },
+    {
+      "theme_id": "v4_t58",
+      "theme_title": "Carácter y Actitud",
+      "items": [
+        { "id": "v4_400", "kanji": "真面目", "kana": "まじめ", "meaning": "Serio / Responsable / Aplicado" },
+        { "id": "v4_401", "kanji": "熱心", "kana": "ねっしん", "meaning": "Entusiasta / Dedicado" },
+        { "id": "v4_402", "kanji": "優しい", "kana": "やさしい", "meaning": "Amable / Cariñoso" },
+        { "id": "v4_403", "kanji": "厳しい", "kana": "きびしい", "meaning": "Estricto / Severo" },
+        { "id": "v4_404", "kanji": "恥ずかしい", "kana": "はずかしい", "meaning": "Avergonzado / Tímido" },
+        { "id": "v4_405", "kanji": "羨ましい", "kana": "うらやましい", "meaning": "Envidiable / Sentir envidia" },
+        { "id": "v4_406", "kanji": "がっかり", "meaning": "Decepcionado / Desanimado" }
+      ]
+    },
+    {
+      "theme_id": "v4_t59",
+      "theme_title": "Pensamiento, Ideas y Decisión",
+      "items": [
+        { "id": "v4_407", "kanji": "意見", "kana": "いけん", "meaning": "Opinión / Punto de vista" },
+        { "id": "v4_408", "kanji": "考え", "kana": "かんがえ", "meaning": "Pensamiento / Idea" },
+        { "id": "v4_409", "kanji": "夢", "kana": "ゆめ", "meaning": "Sueño (al dormir / aspiración)" },
+        { "id": "v4_410", "kanji": "気持ち", "kana": "きもち", "meaning": "Sentimiento / Sensación" },
+        { "id": "v4_411", "kanji": "興味", "kana": "きょうみ", "meaning": "Interés (en algo)" },
+        { "id": "v4_412", "kanji": "反対", "kana": "はんたい", "meaning": "Oposición / En contra" },
+        { "id": "v4_413", "kanji": "賛成", "kana": "さんせい", "meaning": "Aprobación / De acuerdo" }
+      ]
+    },
+    {
+      "theme_id": "v4_t60",
+      "theme_title": "Procesos Mentales y Voluntad",
+      "items": [
+        { "id": "v4_414", "kanji": "考える", "kana": "かんがえる", "meaning": "Pensar / Reflexionar" },
+        { "id": "v4_415", "kanji": "信じる", "kana": "しんじる", "meaning": "Creer / Confiar" },
+        { "id": "v4_416", "kanji": "決める", "kana": "きめる", "meaning": "Decidir (transitivo)" },
+        { "id": "v4_417", "kanji": "決まる", "kana": "きまる", "meaning": "Decidirse / Quedar decidido (intransitivo)" },
+        { "id": "v4_418", "kanji": "思い出す", "kana": "おもいだす", "meaning": "Recordar / Acordarse de repente" },
+        { "id": "v4_419", "kanji": "祈る", "kana": "いのる", "meaning": "Rezar / Desear fervientemente" },
+        { "id": "v4_420", "kanji": "びっくりする", "meaning": "Sorprenderse / Asustarse" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_15",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 15",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_16",
+  "block_title": "Bloque 16: Adjetivos-i Esenciales",
+  "themes": [
+    {
+      "theme_id": "v4_t61",
+      "theme_title": "Cualidades y Valor",
+      "items": [
+        { "id": "v4_421", "kanji": "素晴らしい", "kana": "すばらしい", "meaning": "Maravilloso / Espléndido" },
+        { "id": "v4_422", "kanji": "珍しい", "kana": "めずらしい", "meaning": "Raro / Poco común / Curioso" },
+        { "id": "v4_423", "kanji": "正しい", "kana": "ただしい", "meaning": "Correcto / Justo" },
+        { "id": "v4_424", "kanji": "詳しい", "kana": "くわしい", "meaning": "Detallado / Experto en" },
+        { "id": "v4_425", "kanji": "凄い", "kana": "すごい", "meaning": "Increíble / Asombroso" },
+        { "id": "v4_426", "kanji": "酷い", "kana": "ひどい", "meaning": "Terrible / Cruel / Injusto" },
+        { "id": "v4_427", "kana": "おかしい", "meaning": "Gracioso / Extraño" }
+      ]
+    },
+    {
+      "theme_id": "v4_t62",
+      "theme_title": "Forma, Cantidad y Medida",
+      "items": [
+        { "id": "v4_428", "kanji": "深い", "kana": "ふかい", "meaning": "Profundo" },
+        { "id": "v4_429", "kanji": "浅い", "kana": "あさい", "meaning": "Poco profundo / Superficial" },
+        { "id": "v4_430", "kanji": "固い", "kana": "かたい", "meaning": "Duro / Firme" },
+        { "id": "v4_431", "kanji": "柔らかい", "kana": "やわらかい", "meaning": "Blando / Suave" },
+        { "id": "v4_432", "kanji": "細い", "kana": "ほそい", "meaning": "Delgado / Fino" },
+        { "id": "v4_433", "kanji": "太い", "kana": "ふとい", "meaning": "Grueso / Gordo" },
+        { "id": "v4_434", "kanji": "細かい", "kana": "こまかい", "meaning": "Minucioso / Menudo" }
+      ]
+    },
+    {
+      "theme_id": "v4_t63",
+      "theme_title": "Sabores y Texturas",
+      "items": [
+        { "id": "v4_435", "kanji": "苦い", "kana": "にがい", "meaning": "Amargo" },
+        { "id": "v4_436", "kanji": "酸っぱい", "kana": "すっぱい", "meaning": "Ácido / Agrio" },
+        { "id": "v4_437", "kanji": "塩辛い", "kana": "しおからい", "meaning": "Salado" },
+        { "id": "v4_438", "kanji": "濃い", "kana": "こい", "meaning": "Fuerte (sabor o color) / Espeso" },
+        { "id": "v4_439", "kanji": "薄い", "kana": "うすい", "meaning": "Fino / Flojo / Aguado" },
+        { "id": "v4_440", "kanji": "臭い", "kana": "くさい", "meaning": "Apestoso / Que huele mal" },
+        { "id": "v4_441", "kana": "ぬるい", "meaning": "Tibio / Templado" }
+      ]
+    },
+    {
+      "theme_id": "v4_t64",
+      "theme_title": "Ánimo e Intensidad",
+      "items": [
+        { "id": "v4_442", "kanji": "嬉しい", "kana": "うれしい", "meaning": "Contento / Alegre" },
+        { "id": "v4_443", "kanji": "悲しい", "kana": "かなしい", "meaning": "Triste / Afligido" },
+        { "id": "v4_444", "kanji": "寂しい", "kana": "さびしい", "meaning": "Solitario / Nostálgico" },
+        { "id": "v4_445", "kanji": "怖い", "kana": "こわい", "meaning": "Que da miedo / Temeroso" },
+        { "id": "v4_446", "kanji": "激しい", "kana": "はげしい", "meaning": "Intenso / Fuerte / Violento" },
+        { "id": "v4_447", "kanji": "怪しい", "kana": "あやしい", "meaning": "Sospechoso / Dudoso" },
+        { "id": "v4_448", "kanji": "面倒くさい", "kana": "めんどうくさい", "meaning": "Engorroso / Fastidioso" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_16",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 16",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_17",
+  "block_title": "Bloque 17: Adjetivos-na Esenciales",
+  "themes": [
+    {
+      "theme_id": "v4_t65",
+      "theme_title": "Estado y Condición",
+      "items": [
+        { "id": "v4_449", "kanji": "特別", "kana": "とくべつ", "meaning": "Especial / Particular" },
+        { "id": "v4_450", "kanji": "普通", "kana": "ふつう", "meaning": "Normal / Común / Ordinario" },
+        { "id": "v4_451", "kanji": "複雑", "kana": "ふくざつ", "meaning": "Complicado / Complejo" },
+        { "id": "v4_452", "kanji": "簡単", "kana": "かんたん", "meaning": "Sencillo / Fácil" },
+        { "id": "v4_453", "kanji": "必要", "kana": "ひつよう", "meaning": "Necesario" },
+        { "id": "v4_454", "kanji": "十分", "kana": "じゅうぶん", "meaning": "Suficiente / Bastante" },
+        { "id": "v4_455", "kanji": "無理", "kana": "むり", "meaning": "Imposible / Forzado / Excesivo" }
+      ]
+    },
+    {
+      "theme_id": "v4_t66",
+      "theme_title": "Cualidades y Valoración",
+      "items": [
+        { "id": "v4_456", "kanji": "立派", "kana": "りっぱ", "meaning": "Magnífico / Espléndido / Admirable" },
+        { "id": "v4_457", "kanji": "素敵", "kana": "すてき", "meaning": "Encantador / Estupendo" },
+        { "id": "v4_458", "kanji": "変", "kana": "へん", "meaning": "Raro / Extraño" },
+        { "id": "v4_459", "kanji": "急", "kana": "きゅう", "meaning": "Repentino / Urgente" },
+        { "id": "v4_460", "kanji": "適当", "kana": "てきとう", "meaning": "Adecuado / Superficial (según contexto)" },
+        { "id": "v4_461", "kanji": "盛ん", "kana": "さかん", "meaning": "Próspero / Popular / Activo" },
+        { "id": "v4_462", "kanji": "無駄", "kana": "むだ", "meaning": "Inútil / Desperdicio" }
+      ]
+    },
+    {
+      "theme_id": "v4_t67",
+      "theme_title": "Sentimientos y Personalidad",
+      "items": [
+        { "id": "v4_463", "kanji": "残念", "kana": "ざんねん", "meaning": "Lamentable / Qué lástima" },
+        { "id": "v4_464", "kanji": "幸せ", "kana": "しあわせ", "meaning": "Feliz / Afortunado" },
+        { "id": "v4_465", "kanji": "大好き", "kana": "だいすき", "meaning": "Encantar / Gustar muchísimo" },
+        { "id": "v4_466", "kanji": "大嫌い", "kana": "だいきらい", "meaning": "Odiar / Detestar" },
+        { "id": "v4_467", "kanji": "不思議", "kana": "ふしぎ", "meaning": "Misterioso / Maravilloso / Curioso" },
+        { "id": "v4_468", "kanji": "愉快", "kana": "ゆかい", "meaning": "Alegre / Divertido / Agradable" },
+        { "id": "v4_469", "kanji": "贅沢", "kana": "ぜいたく", "meaning": "Lujoso / Extravagante" }
+      ]
+    },
+    {
+      "theme_id": "v4_t68",
+      "theme_title": "Situaciones y Entorno",
+      "items": [
+        { "id": "v4_470", "kanji": "不便", "kana": "ふべん", "meaning": "Incómodo / Poco práctico" },
+        { "id": "v4_471", "kanji": "邪魔", "kana": "じゃま", "meaning": "Molestia / Estorbo" },
+        { "id": "v4_472", "kanji": "確か", "kana": "たしか", "meaning": "Seguro / Cierto / Si mal no recuerdo" },
+        { "id": "v4_473", "kanji": "真っ直ぐ", "kana": "まっすぐ", "meaning": "Recto / Derecho" },
+        { "id": "v4_474", "kanji": "大事", "kana": "だいじ", "meaning": "Importante / Valioso" },
+        { "id": "v4_475", "kanji": "豊か", "kana": "ゆたか", "meaning": "Abundante / Rico / Próspero" },
+        { "id": "v4_476", "kana": "いろいろ", "meaning": "Varios / Diversos" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_17",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 17",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_18",
+  "block_title": "Bloque 18: Verbos de Movimiento y Desplazamiento",
+  "themes": [
+    {
+      "theme_id": "v4_t69",
+      "theme_title": "Desplazamiento Básico",
+      "items": [
+        { "id": "v4_477", "kanji": "動く", "kana": "うごく", "meaning": "Moverse (intransitivo)" },
+        { "id": "v4_478", "kanji": "動かす", "kana": "うごかす", "meaning": "Mover algo (transitivo)" },
+        { "id": "v4_479", "kanji": "進む", "kana": "すすむ", "meaning": "Avanzar / Progresar" },
+        { "id": "v4_480", "kanji": "向かう", "kana": "むかう", "meaning": "Dirigirse hacia" },
+        { "id": "v4_481", "kanji": "離れる", "kana": "はなれる", "meaning": "Alejarse / Separarse" },
+        { "id": "v4_482", "kanji": "近づく", "kana": "ちかづく", "meaning": "Acercarse" },
+        { "id": "v4_483", "kanji": "回る", "kana": "まわる", "meaning": "Girar / Dar vueltas / Recorrer" }
+      ]
+    },
+    {
+      "theme_id": "v4_t70",
+      "theme_title": "Subir, Bajar y Trayectos",
+      "items": [
+        { "id": "v4_484", "kanji": "上がる", "kana": "あがる", "meaning": "Subir / Elevarse (intransitivo)" },
+        { "id": "v4_485", "kanji": "下がる", "kana": "さがる", "meaning": "Bajar / Descender (intransitivo)" },
+        { "id": "v4_486", "kanji": "登る", "kana": "のぼる", "meaning": "Escalar / Subir (montaña, escaleras)" },
+        { "id": "v4_487", "kanji": "下りる", "kana": "おりる", "meaning": "Bajar (pendiente, escaleras)" },
+        { "id": "v4_488", "kanji": "落ちる", "kana": "おちる", "meaning": "Caerse / Suspender (un examen)" },
+        { "id": "v4_489", "kanji": "滑る", "kana": "すべる", "meaning": "Resbalar / Patinar" },
+        { "id": "v4_490", "kanji": "飛ぶ", "kana": "とぶ", "meaning": "Volar / Saltar" }
+      ]
+    },
+    {
+      "theme_id": "v4_t71",
+      "theme_title": "Acompañar y Recibir",
+      "items": [
+        { "id": "v4_491", "kanji": "連れる", "kana": "つれる", "meaning": "Llevar (a alguien) / Acompañar" },
+        { "id": "v4_492", "kanji": "送る", "kana": "おくる", "meaning": "Acompañar (a la salida/estación) / Enviar" },
+        { "id": "v4_493", "kanji": "届ける", "kana": "とどける", "meaning": "Llevar / Entregar en destino" },
+        { "id": "v4_494", "kanji": "逃がす", "kana": "にがす", "meaning": "Dejar escapar / Soltar" },
+        { "id": "v4_495", "kanji": "追いかける", "kana": "おいかける", "meaning": "Perseguir / Correr tras alguien" },
+        { "id": "v4_496", "kanji": "集まる", "kana": "あつまる", "meaning": "Reunirse / Congregarse" },
+        { "id": "v4_497", "kanji": "別れる", "kana": "わかれる", "meaning": "Separarse / Despedirse / Romper" }
+      ]
+    },
+    {
+      "theme_id": "v4_t72",
+      "theme_title": "Postura y Movimiento Físico",
+      "items": [
+        { "id": "v4_498", "kanji": "揺れる", "kana": "ゆれる", "meaning": "Temblar / Balancearse / Sacudirse" },
+        { "id": "v4_499", "kanji": "踏む", "kana": "ふむ", "meaning": "Pisar" },
+        { "id": "v4_500", "kanji": "蹴る", "kana": "ける", "meaning": "Patear / Dar una patada" },
+        { "id": "v4_501", "kanji": "転ぶ", "kana": "ころぶ", "meaning": "Caerse al suelo / Tropezar" },
+        { "id": "v4_502", "kanji": "うろうろする", "meaning": "Deambular / Dar vueltas sin rumbo" },
+        { "id": "v4_503", "kanji": "ぶつかる", "meaning": "Chocar / Toparse con" },
+        { "id": "v4_504", "kanji": "通う", "kana": "かよう", "meaning": "Ir y venir regularmente (escuela/trabajo)" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_18",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 18",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_19",
+  "block_title": "Bloque 19: Verbos de Acción Cotidiana y Manual",
+  "themes": [
+    {
+      "theme_id": "v4_t73",
+      "theme_title": "Agarrar, Soltar y Lanzar",
+      "items": [
+        { "id": "v4_505", "kanji": "拾う", "kana": "ひろう", "meaning": "Recoger (del suelo)" },
+        { "id": "v4_506", "kanji": "落とす", "kana": "おとす", "meaning": "Dejar caer / Perder algo" },
+        { "id": "v4_507", "kanji": "投げる", "kana": "なげる", "meaning": "Lanzar / Tirar" },
+        { "id": "v4_508", "kanji": "打つ", "kana": "うつ", "meaning": "Golpear / Teclear" },
+        { "id": "v4_509", "kanji": "触る", "kana": "さわる", "meaning": "Tocar / Palpar" },
+        { "id": "v4_510", "kanji": "引っ張る", "kana": "ひっぱる", "meaning": "Tirar de / Jalar" },
+        { "id": "v4_511", "kanji": "捕まえる", "kana": "つかまえる", "meaning": "Atrapar / Capturar" }
+      ]
+    },
+    {
+      "theme_id": "v4_t74",
+      "theme_title": "Envolver, Doblar y Organizar",
+      "items": [
+        { "id": "v4_512", "kanji": "包む", "kana": "つつむ", "meaning": "Envolver / Empaquetar" },
+        { "id": "v4_513", "kanji": "折る", "kana": "おる", "meaning": "Doblar / Romper (rama, hueso)" },
+        { "id": "v4_514", "kanji": "畳む", "kana": "たたむ", "meaning": "Doblar (ropa, futón)" },
+        { "id": "v4_515", "kanji": "結ぶ", "kana": "むすぶ", "meaning": "Atar / Anudar" },
+        { "id": "v4_516", "kanji": "貼る", "kana": "はる", "meaning": "Pegar (sello, cartel)" },
+        { "id": "v4_517", "kanji": "並べる", "kana": "ならべる", "meaning": "Alinear / Colocar en fila" },
+        { "id": "v4_518", "kanji": "飾る", "kana": "かざる", "meaning": "Decorar / Adornar" }
+      ]
+    },
+    {
+      "theme_id": "v4_t75",
+      "theme_title": "Cuidado, Limpieza y Cultivo",
+      "items": [
+        { "id": "v4_519", "kanji": "掃く", "kana": "はく", "meaning": "Barrer" },
+        { "id": "v4_520", "kanji": "磨く", "kana": "みがく", "meaning": "Cepillar (dientes) / Pulir" },
+        { "id": "v4_521", "kanji": "干す", "kana": "ほす", "meaning": "Tender / Secar al aire" },
+        { "id": "v4_522", "kanji": "塗る", "kana": "ぬる", "meaning": "Pintar / Untar" },
+        { "id": "v4_523", "kanji": "植える", "kana": "うえる", "meaning": "Plantar / Sembrar" },
+        { "id": "v4_524", "kanji": "育てる", "kana": "そだてる", "meaning": "Criar / Cultivar" },
+        { "id": "v4_525", "kanji": "飼う", "kana": "かう", "meaning": "Tener / Criar (mascotas)" }
+      ]
+    },
+    {
+      "theme_id": "v4_t76",
+      "theme_title": "Selección, Medida y Otras Acciones",
+      "items": [
+        { "id": "v4_526", "kanji": "見つける", "kana": "みつける", "meaning": "Encontrar / Descubrir" },
+        { "id": "v4_527", "kanji": "選ぶ", "kana": "えらぶ", "meaning": "Elegir / Escoger" },
+        { "id": "v4_528", "kanji": "数える", "kana": "かぞえる", "meaning": "Contar (números)" },
+        { "id": "v4_529", "kanji": "測る", "kana": "はかる", "meaning": "Medir / Pesar" },
+        { "id": "v4_530", "kanji": "隠す", "kana": "かくす", "meaning": "Esconder / Ocultar" },
+        { "id": "v4_531", "kanji": "壊す", "kana": "こわす", "meaning": "Romper / Estropear (transitivo)" },
+        { "id": "v4_532", "kanji": "残る", "kana": "のこる", "meaning": "Quedar / Sobrar (intransitivo)" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_19",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 19",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_20",
+  "block_title": "Bloque 20: Verbos de Comunicación e Interacción",
+  "themes": [
+    {
+      "theme_id": "v4_t77",
+      "theme_title": "Conversar y Expresar",
+      "items": [
+        { "id": "v4_533", "kanji": "誘う", "kana": "さそう", "meaning": "Invitar / Proponer hacer algo juntos" },
+        { "id": "v4_534", "kanji": "断る", "kana": "ことわる", "meaning": "Rechazar / Declinar / Pedir permiso" },
+        { "id": "v4_535", "kanji": "褒める", "kana": "ほめる", "meaning": "Elogiar / Alabar" },
+        { "id": "v4_536", "kanji": "叱る", "kana": "しかる", "meaning": "Regañar / Reprender" },
+        { "id": "v4_537", "kanji": "頼む", "kana": "たのむ", "meaning": "Pedir un favor / Solicitar" },
+        { "id": "v4_538", "kanji": "申し込む", "kana": "もうしこむ", "meaning": "Solicitar / Inscribirse" },
+        { "id": "v4_539", "kanji": "騒ぐ", "kana": "さわぐ", "meaning": "Hacer ruido / Alborotar" }
+      ]
+    },
+    {
+      "theme_id": "v4_t78",
+      "theme_title": "Acuerdos, Promesas y Respuestas",
+      "items": [
+        { "id": "v4_540", "kanji": "答える", "kana": "こたえる", "meaning": "Responder / Contestar" },
+        { "id": "v4_541", "kanji": "尋ねる", "kana": "たずねる", "meaning": "Preguntar / Indagar" },
+        { "id": "v4_542", "kanji": "知らせる", "kana": "しらせる", "meaning": "Informar / Avisar" },
+        { "id": "v4_543", "kanji": "認める", "kana": "みとめる", "meaning": "Reconocer / Admitir / Aprobar" },
+        { "id": "v4_544", "kanji": "許す", "kana": "ゆるす", "meaning": "Perdonar / Permitir" },
+        { "id": "v4_545", "kanji": "賛成する", "kana": "さんせいする", "meaning": "Estar de acuerdo / Aprobar" },
+        { "id": "v4_546", "kanji": "反対する", "kana": "はんたいする", "meaning": "Oponerse / Estar en contra" }
+      ]
+    },
+    {
+      "theme_id": "v4_t79",
+      "theme_title": "Intercambio y Trato",
+      "items": [
+        { "id": "v4_547", "kanji": "贈る", "kana": "おくる", "meaning": "Regalar / Obsequiar" },
+        { "id": "v4_548", "kanji": "受ける", "kana": "うける", "meaning": "Recibir / Presentarse (a un examen)" },
+        { "id": "v4_549", "kanji": "預ける", "kana": "あずける", "meaning": "Depositar / Dejar al cuidado" },
+        { "id": "v4_550", "kanji": "預かる", "kana": "あずかる", "meaning": "Custodiar / Hacerse cargo de" },
+        { "id": "v4_551", "kanji": "取り替える", "kana": "とりかえる", "meaning": "Cambiar / Reemplazar / Canjear" },
+        { "id": "v4_552", "kanji": "貸し出す", "kana": "かしだす", "meaning": "Prestar (biblioteca / equipo)" },
+        { "id": "v4_553", "kanji": "いじめる", "meaning": "Acosar / Molestar / Intimidar" }
+      ]
+    },
+    {
+      "theme_id": "v4_t80",
+      "theme_title": "Interacción en Grupo y Cortesía",
+      "items": [
+        { "id": "v4_554", "kanji": "話し合う", "kana": "はなしあう", "meaning": "Dialogar / Discutir entre varios" },
+        { "id": "v4_555", "kanji": "助け合う", "kana": "たすけあう", "meaning": "Ayudarse mutuamente" },
+        { "id": "v4_556", "kanji": "付き合う", "kana": "つきあう", "meaning": "Salir con alguien / Tratar con" },
+        { "id": "v4_557", "kanji": "招待する", "kana": "しょうたいする", "meaning": "Invitar (a un evento/fiesta)" },
+        { "id": "v4_558", "kanji": "紹介する", "kana": "しょうかいする", "meaning": "Presentar (a alguien)" },
+        { "id": "v4_559", "kanji": "お辞儀する", "kana": "おじぎする", "meaning": "Hacer una reverencia" },
+        { "id": "v4_560", "kanji": "うなずく", "meaning": "Asentir con la cabeza" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_20",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 20",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_21",
+  "block_title": "Bloque 21: Verbos de Cambio y Estado (Transitivos/Intransitivos)",
+  "themes": [
+    {
+      "theme_id": "v4_t81",
+      "theme_title": "Abrir, Cerrar y Encender/Apagar",
+      "items": [
+        { "id": "v4_561", "kanji": "開く", "kana": "あく", "meaning": "Abrirse (intransitivo)" },
+        { "id": "v4_562", "kanji": "閉まる", "kana": "しまる", "meaning": "Cerrarse (intransitivo)" },
+        { "id": "v4_563", "kanji": "点く", "kana": "つく", "meaning": "Encenderse (luz, aparato)" },
+        { "id": "v4_564", "kanji": "点ける", "kana": "つける", "meaning": "Encender algo (luz, aparato)" },
+        { "id": "v4_565", "kanji": "消える", "kana": "きえる", "meaning": "Apagarse / Desaparecer" },
+        { "id": "v4_566", "kanji": "掛かる", "kana": "かかる", "meaning": "Colgar / Cerrarse con llave / Tardar" },
+        { "id": "v4_567", "kanji": "掛ける", "kana": "かける", "meaning": "Colgar algo / Echar llave" }
+      ]
+    },
+    {
+      "theme_id": "v4_t82",
+      "theme_title": "Empezar, Terminar y Cambiar",
+      "items": [
+        { "id": "v4_568", "kanji": "始まる", "kana": "はじまる", "meaning": "Empezar / Comenzar (intransitivo)" },
+        { "id": "v4_569", "kanji": "始める", "kana": "はじめる", "meaning": "Empezar algo (transitivo)" },
+        { "id": "v4_570", "kanji": "終わる", "kana": "おわる", "meaning": "Terminar / Acabar (intransitivo)" },
+        { "id": "v4_571", "kanji": "終える", "kana": "おえる", "meaning": "Terminar algo (transitivo)" },
+        { "id": "v4_572", "kanji": "変わる", "kana": "かわる", "meaning": "Cambiar / Transformarse (intransitivo)" },
+        { "id": "v4_573", "kanji": "変える", "kana": "かえる", "meaning": "Cambiar algo (transitivo)" },
+        { "id": "v4_574", "kanji": "増える", "kana": "ふえる", "meaning": "Aumentar / Incrementarse (intransitivo)" }
+      ]
+    },
+    {
+      "theme_id": "v4_t83",
+      "theme_title": "Crecer, Disminuir y Unir",
+      "items": [
+        { "id": "v4_575", "kanji": "増やす", "kana": "ふやす", "meaning": "Aumentar algo (transitivo)" },
+        { "id": "v4_576", "kanji": "減る", "kana": "へる", "meaning": "Disminuir / Reducirse (intransitivo)" },
+        { "id": "v4_577", "kanji": "減らす", "kana": "へらす", "meaning": "Disminuir algo (transitivo)" },
+        { "id": "v4_578", "kanji": "繋がる", "kana": "つながる", "meaning": "Conectarse / Unirse (intransitivo)" },
+        { "id": "v4_579", "kanji": "繋ぐ", "kana": "つなぐ", "meaning": "Conectar / Unir algo (transitivo)" },
+        { "id": "v4_580", "kanji": "折れる", "kana": "おれる", "meaning": "Romperse / Doblarse (intransitivo)" },
+        { "id": "v4_581", "kanji": "破れる", "kana": "やぶれる", "meaning": "Rasgarse / Romperse (papel, tela)" }
+      ]
+    },
+    {
+      "theme_id": "v4_t84",
+      "theme_title": "Temperatura, Humedad y Adaptación",
+      "items": [
+        { "id": "v4_582", "kanji": "冷える", "kana": "ひえる", "meaning": "Enfriarse (intransitivo)" },
+        { "id": "v4_583", "kanji": "温まる", "kana": "あたたまる", "meaning": "Calentarse (intransitivo)" },
+        { "id": "v4_584", "kanji": "温める", "kana": "あたためる", "meaning": "Calentar algo (transitivo)" },
+        { "id": "v4_585", "kanji": "濡れる", "kana": "ぬれる", "meaning": "Mojarse (intransitivo)" },
+        { "id": "v4_586", "kanji": "濡らす", "kana": "ぬらす", "meaning": "Mojar algo (transitivo)" },
+        { "id": "v4_587", "kanji": "過ぎる", "kana": "すぎる", "meaning": "Pasar (el tiempo) / Excederse" },
+        { "id": "v4_588", "kanji": "慣れる", "kana": "なれる", "meaning": "Acostumbrarse" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_21",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 21",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_22",
+  "block_title": "Bloque 22: Verbos Compuestos y Mentales",
+  "themes": [
+    {
+      "theme_id": "v4_t85",
+      "theme_title": "Memoria, Percepción y Comprensión",
+      "items": [
+        { "id": "v4_589", "kanji": "聞こえる", "kana": "きこえる", "meaning": "Oírse / Ser audible" },
+        { "id": "v4_590", "kanji": "見える", "kana": "みえる", "meaning": "Verse / Ser visible" },
+        { "id": "v4_591", "kanji": "見つかる", "kana": "みつかる", "meaning": "Ser encontrado / Aparecer" },
+        { "id": "v4_592", "kanji": "気付く", "kana": "きづく", "meaning": "Darse cuenta / Percatarse" },
+        { "id": "v4_593", "kanji": "比べる", "kana": "くらべる", "meaning": "Comparar / Cotejar" },
+        { "id": "v4_594", "kanji": "確認する", "kana": "かくにんする", "meaning": "Confirmar / Verificar" },
+        { "id": "v4_595", "kanji": "想像する", "kana": "そうぞうする", "meaning": "Imaginar / Suponer" }
+      ]
+    },
+    {
+      "theme_id": "v4_t86",
+      "theme_title": "Intento, Esfuerzo y Logro",
+      "items": [
+        { "id": "v4_596", "kanji": "試す", "kana": "ためす", "meaning": "Probar / Intentar" },
+        { "id": "v4_597", "kanji": "努力する", "kana": "どりょくする", "meaning": "Esforzarse" },
+        { "id": "v4_598", "kanji": "失敗する", "kana": "しっぱいする", "meaning": "Fracasar / Fallar" },
+        { "id": "v4_599", "kanji": "成功する", "kana": "せいこうする", "meaning": "Tener éxito / Lograr" },
+        { "id": "v4_600", "kanji": "諦める", "kana": "あきらめる", "meaning": "Rendirse / Darse por vencido" },
+        { "id": "v4_601", "kanji": "我慢する", "kana": "がまんする", "meaning": "Aguantar / Soportar / Tener paciencia" },
+        { "id": "v4_602", "kanji": "無理する", "kana": "むりする", "meaning": "Forzarse demasiado / Hacer un sobreesfuerzo" }
+      ]
+    },
+    {
+      "theme_id": "v4_t87",
+      "theme_title": "Verbos Compuestos de Acción",
+      "items": [
+        { "id": "v4_603", "kanji": "取り出す", "kana": "とりだす", "meaning": "Sacar (de dentro de algo)" },
+        { "id": "v4_604", "kanji": "片付ける", "kana": "かたづける", "meaning": "Ordenar / Recoger / Despejar" },
+        { "id": "v4_605", "kanji": "申し込む", "kana": "もうしこむ", "meaning": "Solicitar / Apuntarse" },
+        { "id": "v4_606", "kanji": "引き受ける", "kana": "ひきうける", "meaning": "Aceptar (un encargo) / Encargarse" },
+        { "id": "v4_607", "kanji": "見直す", "kana": "みなおす", "meaning": "Revisar / Reconsiderar" },
+        { "id": "v4_608", "kanji": "やり直す", "kana": "やりなおす", "meaning": "Volver a hacer / Rehacer" },
+        { "id": "v4_609", "kanji": "思い切る", "kana": "おもいきる", "meaning": "Decidirse / Atreverse" }
+      ]
+    },
+    {
+      "theme_id": "v4_t88",
+      "theme_title": "Actitud Mental y Relación",
+      "items": [
+        { "id": "v4_610", "kanji": "安心する", "kana": "あんしんする", "meaning": "Aliviarse / Quedarse tranquilo" },
+        { "id": "v4_611", "kanji": "心配する", "kana": "しんぱいする", "meaning": "Preocuparse" },
+        { "id": "v4_612", "kanji": "反対する", "kana": "はんたいする", "meaning": "Oponerse / Estar en desacuerdo" },
+        { "id": "v4_613", "kanji": "賛成する", "kana": "さんせいする", "meaning": "Apoyar / Estar de acuerdo" },
+        { "id": "v4_614", "kanji": "注意する", "kana": "ちゅういする", "meaning": "Tener cuidado / Advertir" },
+        { "id": "v4_615", "kanji": "遠慮する", "kana": "えんりょする", "meaning": "Contenerse / Ser reservado / Abstenerse" },
+        { "id": "v4_616", "kanji": "期待する", "kana": "きたいする", "meaning": "Esperar con ilusión / Tener expectativas" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_22",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 22",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_23",
+  "block_title": "Bloque 23: Adverbios de Frecuencia, Grado y Modo",
+  "themes": [
+    {
+      "theme_id": "v4_t89",
+      "theme_title": "Tiempo, Secuencia y Frecuencia",
+      "items": [
+        { "id": "v4_617", "kana": "まず", "meaning": "En primer lugar / Primero" },
+        { "id": "v4_618", "kana": "もうすぐ", "meaning": "Pronto / Ya casi" },
+        { "id": "v4_619", "kana": "そのうち", "meaning": "Dentro de poco / Con el tiempo" },
+        { "id": "v4_620", "kana": "いよいよ", "meaning": "Por fin / Finalmente / Cada vez más" },
+        { "id": "v4_621", "kana": "とうとう", "meaning": "Finalmente / Al fin (tras larga espera)" },
+        { "id": "v4_622", "kana": "やっと", "meaning": "Por fin / A duras penas" },
+        { "id": "v4_623", "kana": "たびたび", "meaning": "A menudo / Repetidamente" }
+      ]
+    },
+    {
+      "theme_id": "v4_t90",
+      "theme_title": "Grado, Cantidad y Proporción",
+      "items": [
+        { "id": "v4_624", "kanji": "非常に", "kana": "ひじょうに", "meaning": "Extremadamente / Sumamente" },
+        { "id": "v4_625", "kana": "かなり", "meaning": "Bastante / Notablemente" },
+        { "id": "v4_626", "kana": "ずいぶん", "meaning": "Bastante / Considerablemente" },
+        { "id": "v4_627", "kana": "ほとんど", "meaning": "Casi / La mayor parte" },
+        { "id": "v4_628", "kana": "すっかり", "meaning": "Completamente / Totalmente" },
+        { "id": "v4_629", "kanji": "約", "kana": "やく", "meaning": "Aproximadamente / Unos" },
+        { "id": "v4_630", "kana": "なかなか", "meaning": "Bastante / No fácilmente (con negativo)" }
+      ]
+    },
+    {
+      "theme_id": "v4_t91",
+      "theme_title": "Modo y Actitud",
+      "items": [
+        { "id": "v4_631", "kana": "はっきり", "meaning": "Claramente / Con claridad" },
+        { "id": "v4_632", "kana": "しっかり", "meaning": "Firmemente / Bien / Con diligencia" },
+        { "id": "v4_633", "kana": "そっと", "meaning": "Suavemente / En silencio / Sin hacer ruido" },
+        { "id": "v4_634", "kanji": "急に", "kana": "きゅうに", "meaning": "De repente / Repentinamente" },
+        { "id": "v4_635", "kanji": "別々に", "kana": "べつべつに", "meaning": "Por separado" },
+        { "id": "v4_636", "kanji": "一生懸命", "kana": "いっしょうけんめい", "meaning": "Con todas las fuerzas / Al máximo" },
+        { "id": "v4_637", "kana": "わざわざ", "meaning": "Expresamente / Tomándose la molestia" }
+      ]
+    },
+    {
+      "theme_id": "v4_t92",
+      "theme_title": "Certeza, Suposición y Énfasis",
+      "items": [
+        { "id": "v4_638", "kana": "きっと", "meaning": "Seguramente / Sin duda" },
+        { "id": "v4_639", "kana": "たぶん", "meaning": "Probablemente / Quizás" },
+        { "id": "v4_640", "kana": "もしかしたら", "meaning": "Tal vez / Puede que / Acaso" },
+        { "id": "v4_641", "kana": "やはり", "meaning": "Como era de esperar / Al fin y al cabo" },
+        { "id": "v4_642", "kanji": "特に", "kana": "とくに", "meaning": "Especialmente / En particular" },
+        { "id": "v4_643", "kana": "ぜひ", "meaning": "Sin falta / Por todos los medios" },
+        { "id": "v4_644", "kanji": "決して", "kana": "けっして", "meaning": "Nunca / De ningún modo (con negativo)" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_23",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 23",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_24",
+  "block_title": "Bloque 24: Conectores, Expresiones y Cortesía",
+  "themes": [
+    {
+      "theme_id": "v4_t93",
+      "theme_title": "Conectores de Causa y Contraste",
+      "items": [
+        { "id": "v4_645", "kana": "それで", "meaning": "Por eso / Por lo tanto" },
+        { "id": "v4_646", "kana": "それに", "meaning": "Además / Encima" },
+        { "id": "v4_647", "kana": "それでは", "meaning": "Bueno, entonces / En ese caso" },
+        { "id": "v4_648", "kana": "けれど", "meaning": "Pero / Sin embargo" },
+        { "id": "v4_649", "kana": "しかし", "meaning": "Sin embargo / No obstante (formal)" },
+        { "id": "v4_650", "kana": "ですから", "meaning": "Por consiguiente / Así que (cortés)" },
+        { "id": "v4_651", "kana": "ところで", "meaning": "Por cierto / A propósito" }
+      ]
+    },
+    {
+      "theme_id": "v4_t94",
+      "theme_title": "Secuencia y Explicación",
+      "items": [
+        { "id": "v4_652", "kana": "すると", "meaning": "Entonces / Acto seguido" },
+        { "id": "v4_653", "kana": "つまり", "meaning": "Es decir / En resumen" },
+        { "id": "v4_654", "kana": "たとえば", "meaning": "Por ejemplo" },
+        { "id": "v4_655", "kana": "または", "meaning": "O / O bien" },
+        { "id": "v4_656", "kana": "なぜなら", "meaning": "Porque / La razón es que" },
+        { "id": "v4_657", "kana": "するとすぐ", "meaning": "Inmediatamente después" },
+        { "id": "v4_658", "kanji": "結局", "kana": "けっきょく", "meaning": "Al final / Después de todo" }
+      ]
+    },
+    {
+      "theme_id": "v4_t95",
+      "theme_title": "Expresiones Sociales y Cortesía",
+      "items": [
+        { "id": "v4_659", "kana": "お先に失礼します", "meaning": "Con permiso, me retiro antes" },
+        { "id": "v4_660", "kana": "ごちそうさま", "meaning": "Gracias por la comida (al terminar)" },
+        { "id": "v4_661", "kana": "お邪魔します", "meaning": "Con permiso (al entrar en casa ajena)" },
+        { "id": "v4_662", "kana": "お大事に", "meaning": "Que te mejores / Cuídate" },
+        { "id": "v4_663", "kana": "かしこまりました", "meaning": "Por supuesto / Entendido (muy formal)" },
+        { "id": "v4_664", "kana": "申し訳ありません", "meaning": "Lo siento muchísimo (disculpa formal)" },
+        { "id": "v4_665", "kana": "おかげさまで", "meaning": "Gracias a usted / Por suerte" }
+      ]
+    },
+    {
+      "theme_id": "v4_t96",
+      "theme_title": "Pronombres y Tratamientos Formales",
+      "items": [
+        { "id": "v4_666", "kanji": "私", "kana": "わたくし", "meaning": "Yo (muy formal / humilde)" },
+        { "id": "v4_667", "kanji": "僕", "kana": "ぼく", "meaning": "Yo (masculino, informal)" },
+        { "id": "v4_668", "kana": "こちら", "meaning": "Por aquí / Esta persona (cortés)" },
+        { "id": "v4_669", "kana": "そちら", "meaning": "Por ahí / Usted / Esa persona" },
+        { "id": "v4_670", "kana": "あちら", "meaning": "Por allá / Aquella persona" },
+        { "id": "v4_671", "kana": "どちら", "meaning": "Cuál (de dos) / Dónde (cortés)" },
+        { "id": "v4_672", "kanji": "皆様", "kana": "みなさま", "meaning": "Todos ustedes / Señoras y señores" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_24",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 24",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_25",
+  "block_title": "Bloque 25: Katakana y Préstamos (N4)",
+  "themes": [
+    {
+      "theme_id": "v4_t97",
+      "theme_title": "Hogar, Oficina y Objetos",
+      "items": [
+        { "id": "v4_673", "kana": "エアコン", "meaning": "Aire acondicionado" },
+        { "id": "v4_674", "kana": "コンセント", "meaning": "Enchufe / Toma de corriente" },
+        { "id": "v4_675", "kana": "タオル", "meaning": "Toalla" },
+        { "id": "v4_676", "kana": "ドライヤー", "meaning": "Secador de pelo" },
+        { "id": "v4_677", "kana": "ゴミ", "meaning": "Basura" },
+        { "id": "v4_678", "kana": "メモ", "meaning": "Nota / Apunte" },
+        { "id": "v4_679", "kana": "コピー", "meaning": "Fotocopia / Copia" }
+      ]
+    },
+    {
+      "theme_id": "v4_t98",
+      "theme_title": "Gastronomía y Bebidas",
+      "items": [
+        { "id": "v4_680", "kana": "ジュース", "meaning": "Zumo / Jugo" },
+        { "id": "v4_681", "kana": "サラダ", "meaning": "Ensalada" },
+        { "id": "v4_682", "kana": "ステーキ", "meaning": "Filete / Bistec" },
+        { "id": "v4_683", "kana": "アイスクリーム", "meaning": "Helado" },
+        { "id": "v4_684", "kana": "サンドイッチ", "meaning": "Sándwich" },
+        { "id": "v4_685", "kana": "アルコール", "meaning": "Alcohol / Bebida alcohólica" },
+        { "id": "v4_686", "kana": "メニュー", "meaning": "Menú / Carta" }
+      ]
+    },
+    {
+      "theme_id": "v4_t99",
+      "theme_title": "Viajes, Servicios y Compras",
+      "items": [
+        { "id": "v4_687", "kana": "パスポート", "meaning": "Pasaporte" },
+        { "id": "v4_688", "kana": "チェックイン", "meaning": "Registro de entrada (hotel)" },
+        { "id": "v4_689", "kana": "クレジットカード", "meaning": "Tarjeta de crédito" },
+        { "id": "v4_690", "kana": "レジ", "meaning": "Caja registradora" },
+        { "id": "v4_691", "kana": "プレゼント", "meaning": "Regalo" },
+        { "id": "v4_692", "kana": "サービス", "meaning": "Servicio / Cortesía de la casa" },
+        { "id": "v4_693", "kana": "ボランティア", "meaning": "Voluntariado / Voluntario" }
+      ]
+    },
+    {
+      "theme_id": "v4_t100",
+      "theme_title": "Conceptos, Sociedad y Cultura",
+      "items": [
+        { "id": "v4_694", "kana": "レベル", "meaning": "Nivel" },
+        { "id": "v4_695", "kana": "バランス", "meaning": "Equilibrio / Balance" },
+        { "id": "v4_696", "kana": "チャンス", "meaning": "Oportunidad" },
+        { "id": "v4_697", "kana": "タイプ", "meaning": "Tipo / Estilo / Gusto" },
+        { "id": "v4_698", "kana": "コミュニケーション", "meaning": "Comunicación" },
+        { "id": "v4_699", "kana": "ユーモア", "meaning": "Humor" },
+        { "id": "v4_700", "kana": "アニメ", "meaning": "Animación japonesa / Anime" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_25",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 25",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_26",
+  "block_title": "Bloque 26: Conceptos Abstractos, Cantidad y Relación",
+  "themes": [
+    {
+      "theme_id": "v4_t101",
+      "theme_title": "Propósito, Método y Resultado",
+      "items": [
+        { "id": "v4_701", "kanji": "目的", "kana": "もくてき", "meaning": "Objetivo / Propósito" },
+        { "id": "v4_702", "kanji": "方法", "kana": "ほうほう", "meaning": "Método / Manera" },
+        { "id": "v4_703", "kanji": "結果", "kana": "けっか", "meaning": "Resultado / Consecuencia" },
+        { "id": "v4_704", "kanji": "場合", "kana": "ばあい", "meaning": "Caso / Situación" },
+        { "id": "v4_705", "kanji": "機会", "kana": "きかい", "meaning": "Oportunidad / Ocasión" },
+        { "id": "v4_706", "kanji": "状態", "kana": "じょうたい", "meaning": "Estado / Condición" },
+        { "id": "v4_707", "kanji": "種類", "kana": "しゅるい", "meaning": "Tipo / Clase / Variedad" }
+      ]
+    },
+    {
+      "theme_id": "v4_t102",
+      "theme_title": "Límites, Proporción y Medida",
+      "items": [
+        { "id": "v4_708", "kanji": "以上", "kana": "いじょう", "meaning": "Más de / Por encima de" },
+        { "id": "v4_709", "kanji": "以下", "kana": "いか", "meaning": "Menos de / Por debajo de" },
+        { "id": "v4_710", "kanji": "以内", "kana": "いない", "meaning": "Dentro de (un límite de tiempo/cantidad)" },
+        { "id": "v4_711", "kanji": "以外", "kana": "いがい", "meaning": "Excepto / Aparte de" },
+        { "id": "v4_712", "kanji": "割合", "kana": "わりあい", "meaning": "Proporción / Porcentaje" },
+        { "id": "v4_713", "kanji": "倍", "kana": "ばい", "meaning": "Doble / Veces (multiplicador)" },
+        { "id": "v4_714", "kanji": "程度", "kana": "ていど", "meaning": "Grado / Nivel / Medida" }
+      ]
+    },
+    {
+      "theme_id": "v4_t103",
+      "theme_title": "Comparación, Rasgos y Valoración",
+      "items": [
+        { "id": "v4_715", "kanji": "違い", "kana": "ちがい", "meaning": "Diferencia / Distinción" },
+        { "id": "v4_716", "kanji": "共通", "kana": "きょうつう", "meaning": "En común / Compartido" },
+        { "id": "v4_717", "kanji": "特徴", "kana": "とくちょう", "meaning": "Característica / Rasgo distintivo" },
+        { "id": "v4_718", "kanji": "長所", "kana": "ちょうしょ", "meaning": "Punto fuerte / Virtud" },
+        { "id": "v4_719", "kanji": "短所", "kana": "たんしょ", "meaning": "Punto débil / Defecto" },
+        { "id": "v4_720", "kanji": "利点", "kana": "りてん", "meaning": "Ventaja / Punto a favor" },
+        { "id": "v4_721", "kanji": "不足", "kana": "ふそく", "meaning": "Falta / Escasez / Insuficiencia" }
+      ]
+    },
+    {
+      "theme_id": "v4_t104",
+      "theme_title": "Estructura y Orientación Espacial",
+      "items": [
+        { "id": "v4_722", "kanji": "全体", "kana": "ぜんたい", "meaning": "Totalidad / Conjunto" },
+        { "id": "v4_723", "kanji": "部分", "kana": "ぶぶん", "meaning": "Parte / Porción" },
+        { "id": "v4_724", "kanji": "中心", "kana": "ちゅうしん", "meaning": "Centro / Núcleo" },
+        { "id": "v4_725", "kanji": "周り", "kana": "まわり", "meaning": "Alrededores / Entorno" },
+        { "id": "v4_726", "kanji": "表面", "kana": "ひょうめん", "meaning": "Superficie / Apariencia externa" },
+        { "id": "v4_727", "kanji": "表", "kana": "おもて", "meaning": "Anverso / Parte delantera / Exterior" },
+        { "id": "v4_728", "kanji": "裏", "kana": "うら", "meaning": "Reverso / Parte trasera" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_26",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 26",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_27",
+  "block_title": "Bloque 27: Sustantivos Cotidianos, Materiales y Contadores",
+  "themes": [
+    {
+      "theme_id": "v4_t105",
+      "theme_title": "Materiales y Sustancias",
+      "items": [
+        { "id": "v4_729", "kanji": "鉄", "kana": "てつ", "meaning": "Hierro" },
+        { "id": "v4_730", "kanji": "銀", "kana": "ぎん", "meaning": "Plata (metal)" },
+        { "id": "v4_731", "kanji": "毛", "kana": "け", "meaning": "Pelo / Vello / Lana" },
+        { "id": "v4_732", "kanji": "皮", "kana": "かわ", "meaning": "Piel / Cuero / Cáscara" },
+        { "id": "v4_733", "kanji": "板", "kana": "いた", "meaning": "Tabla / Plancha (de madera o metal)" },
+        { "id": "v4_734", "kanji": "玉", "kana": "たま", "meaning": "Bola / Esfera / Joya" },
+        { "id": "v4_735", "kana": "プラスチック", "meaning": "Plástico" }
+      ]
+    },
+    {
+      "theme_id": "v4_t106",
+      "theme_title": "Objetos y Señales",
+      "items": [
+        { "id": "v4_736", "kanji": "印", "kana": "しるし", "meaning": "Marca / Señal / Símbolo" },
+        { "id": "v4_737", "kanji": "線", "kana": "せん", "meaning": "Línea / Cable / Vía férrea" },
+        { "id": "v4_738", "kanji": "点", "kana": "てん", "meaning": "Punto / Puntuación" },
+        { "id": "v4_739", "kanji": "輪", "kana": "わ", "meaning": "Aro / Círculo / Rueda" },
+        { "id": "v4_740", "kanji": "角", "kana": "かど", "meaning": "Esquina / Ángulo" },
+        { "id": "v4_741", "kanji": "隅", "kana": "すみ", "meaning": "Rincón (interior)" },
+        { "id": "v4_742", "kanji": "穴", "kana": "あな", "meaning": "Agujero / Hoyo" }
+      ]
+    },
+    {
+      "theme_id": "v4_t107",
+      "theme_title": "Contadores y Unidades Específicas",
+      "items": [
+        { "id": "v4_743", "kanji": "軒", "kana": "けん", "meaning": "Contador para casas y edificios" },
+        { "id": "v4_744", "kanji": "畳", "kana": "じょう", "meaning": "Contador de tamaño (esteras de tatami)" },
+        { "id": "v4_745", "kanji": "足", "kana": "そく", "meaning": "Contador para pares de calzado" },
+        { "id": "v4_746", "kanji": "通", "kana": "つう", "meaning": "Contador para cartas y documentos" },
+        { "id": "v4_747", "kanji": "件", "kana": "けん", "meaning": "Contador para asuntos, casos o incidentes" },
+        { "id": "v4_748", "kanji": "種類", "kana": "しゅるい", "meaning": "Contador de tipos o variedades" },
+        { "id": "v4_749", "kanji": "キロ", "meaning": "Kilogramo / Kilómetro" }
+      ]
+    },
+    {
+      "theme_id": "v4_t108",
+      "theme_title": "Nociones de Tiempo y Edad",
+      "items": [
+        { "id": "v4_750", "kanji": "世紀", "kana": "せいき", "meaning": "Siglo" },
+        { "id": "v4_751", "kanji": "時代", "kana": "じだい", "meaning": "Época / Era / Periodo histórico" },
+        { "id": "v4_752", "kanji": "現代", "kana": "げんだい", "meaning": "Época actual / Edad contemporánea" },
+        { "id": "v4_753", "kanji": "年齢", "kana": "ねんれい", "meaning": "Edad (formal)" },
+        { "id": "v4_754", "kanji": "平日", "kana": "へいじつ", "meaning": "Día laborable / Entre semana" },
+        { "id": "v4_755", "kanji": "休日", "kana": "きゅうじつ", "meaning": "Día festivo / Día libre" },
+        { "id": "v4_756", "kanji": "記念日", "kana": "きねんび", "meaning": "Aniversario / Día conmemorativo" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_27",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 27",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+},
+{
+  "block_id": "v4_block_28",
+  "block_title": "Bloque 28: Onomatopeyas y Expresiones Descriptivas",
+  "themes": [
+    {
+      "theme_id": "v4_t109",
+      "theme_title": "Sonidos y Sensaciones",
+      "items": [
+        { "id": "v4_757", "kana": "どきどき", "meaning": "Latir fuerte el corazón (nervios o emoción)" },
+        { "id": "v4_758", "kana": "わくわく", "meaning": "Emocionado / Ilusionado" },
+        { "id": "v4_759", "kana": "いらいら", "meaning": "Irritado / Impaciente" },
+        { "id": "v4_760", "kana": "ぺこぺこ", "meaning": "Muerto de hambre / Muy hambriento" },
+        { "id": "v4_761", "kana": "ぐっすり", "meaning": "Profundamente (dormir)" }
+      ]
+    },
+    {
+      "theme_id": "v4_t110",
+      "theme_title": "Estados y Apariencia Visual",
+      "items": [
+        { "id": "v4_762", "kana": "ぴかぴか", "meaning": "Reluciente / Brillante / Nuevo" },
+        { "id": "v4_763", "kana": "ぼろぼろ", "meaning": "Destrozado / Muy gastado / Hecho polvo" },
+        { "id": "v4_764", "kana": "ふわふわ", "meaning": "Esponjoso / Suave / Flotante" },
+        { "id": "v4_765", "kana": "ぬるぬる", "meaning": "Resbaladizo / Viscoso" },
+        { "id": "v4_766", "kana": "ざらざら", "meaning": "Áspero / Rugoso" }
+      ]
+    },
+    {
+      "theme_id": "v4_t111",
+      "theme_title": "Modismos y Frases Idiomáticas",
+      "items": [
+        { "id": "v4_767", "kanji": "役に立つ", "kana": "やくにたつ", "meaning": "Ser útil / Servir de ayuda" },
+        { "id": "v4_768", "kanji": "気が付く", "kana": "きがつく", "meaning": "Percatarse / Caer en la cuenta" },
+        { "id": "v4_769", "kanji": "気に入る", "kana": "きにいる", "meaning": "Gustar / Agradar (algo a alguien)" },
+        { "id": "v4_770", "kanji": "気をつける", "kana": "きをつける", "meaning": "Tener cuidado / Prestar atención" },
+        { "id": "v4_771", "kanji": "お世話になる", "kana": "おせわになる", "meaning": "Recibir ayuda o atenciones de alguien" },
+        { "id": "v4_772", "kanji": "無理をする", "kana": "むりをする", "meaning": "Esforzarse en exceso / Forzarse" }
+      ]
+    },
+    {
+      "theme_id": "v4_t112",
+      "theme_title": "Matices y Modo de Acción",
+      "items": [
+        { "id": "v4_773", "kana": "うっかり", "meaning": "Sin querer / Por descuido" },
+        { "id": "v4_774", "kana": "さっぱり", "meaning": "Refrescante / En absoluto (con negativo)" },
+        { "id": "v4_775", "kana": "ぴったり", "meaning": "Exacto / Justo a la medida" },
+        { "id": "v4_776", "kana": "のんびり", "meaning": "Tranquilamente / Sin prisas / Relajado" },
+        { "id": "v4_777", "kana": "にこにこ", "meaning": "Sonriendo alegremente" },
+        { "id": "v4_778", "kana": "ぐずぐず", "meaning": "Remolonear / Tardar mucho en decidirse" }
+      ]
+    },
+    {
+      "theme_id": "cp_v4_28",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 28",
+      "requires_count": 4,
+      "items": []
+    }
+  ]
+}
+]
