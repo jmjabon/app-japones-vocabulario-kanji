@@ -81,20 +81,6 @@ const formatVocabDisplay = (item, isLarge = false) => {
 
 // --- HOME HUB / PANTALLA DE INICIO ---
 
-const bootApp = async () => {
-    try {
-        initUI();
-        appState = loadProgress();
-        manifestData = await getManifest();
-        if (!manifestData) throw new Error("No se pudo cargar el manifest.json");
-        await preloadLevelStats();
-        renderDashboard();
-    } catch (error) {
-        document.getElementById('app-view').innerHTML = `<div class="p-6 bg-red-50 text-red-800 border-2 border-red-200 rounded-3xl max-w-md mx-auto mt-10 apple-shadow"><p class="font-bold text-xl mb-2"><i data-lucide="alert-triangle" class="inline w-6 h-6 mb-1"></i> Error fatal</p><p class="text-sm font-medium">${error.message}</p></div>`;
-        lucide.createIcons();
-    }
-};
-
 const renderDashboard = () => {
     appState = loadProgress();
     const activeLevel = getActiveLevel();

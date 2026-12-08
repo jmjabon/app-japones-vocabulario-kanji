@@ -793,7 +793,7 @@
         { "id": "v4_340", "kanji": "情報", "kana": "じょうほう", "meaning": "Información" },
         { "id": "v4_341", "kanji": "週刊誌", "kana": "しゅうかんし", "meaning": "Revista semanal" },
         { "id": "v4_342", "kanji": "出版", "kana": "しゅっぱん", "meaning": "Publicación / Edición" },
-        { "id": "v4_343", "kana": "編集", "kana": "へんしゅう", "meaning": "Edición / Redacción" }
+        { "id": "v4_343", "kanji": "編集", "kana": "へんしゅう", "meaning": "Edición / Redacción" }
       ]
     },
     {
